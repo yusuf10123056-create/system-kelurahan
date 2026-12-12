@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  /* Warna Utama (dari screenshot acuan Data Penduduk) */
+  --primary: #1e3a8a;
+  --primary-hover: #172e6e;
+  --primary-foreground: #ffffff;
+  --primary-soft: #eff6ff;
+  --primary-soft-foreground: #1d4ed8;
+
+  /* Latar & Permukaan */
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-muted: #f1f5f9;
+  --foreground: #0f172a;
+  --muted-foreground: #64748b;
+
+  /* Garis & Bayangan */
+  --border: #e5e7eb;
+  --border-input: #cbd5e1;
+  --ring: #1e3a8a;
+
+  /* Radius & Shadow */
+  --radius-card: 16px;
+  --radius-control: 10px;
+  --shadow-card: 0 1px 2px 0 rgb(15 23 42 / 0.04), 0 1px 3px 0 rgb(15 23 42 / 0.03);
+
+  /* Badge Status */
+  --badge-info-bg: #eff6ff;
+  --badge-info-fg: #1d4ed8;
+  --badge-info-border: #bfdbfe;
+
+  --badge-success-bg: #ecfdf5;
+  --badge-success-fg: #047857;
+  --badge-success-border: #a7f3d0;
+
+  --badge-warning-bg: #fffbeb;
+  --badge-warning-fg: #b45309;
+  --badge-warning-border: #fde68a;
+
+  --badge-danger-bg: #fef2f2;
+  --badge-danger-fg: #b91c1c;
+  --badge-danger-border: #fecaca;
+
+  --badge-neutral-bg: #f1f5f9;
+  --badge-neutral-fg: #475569;
+  --badge-neutral-border: #e2e8f0;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-soft-foreground: var(--primary-soft-foreground);
+
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-border: var(--border);
+  --color-border-input: var(--border-input);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.card-shell {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.print-only {
+  display: none;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .print-hidden {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-table-container {
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .print-table-container table {
+    font-size: 10px !important;
+  }
+
+  .print-table-container th,
+  .print-table-container td {
+    position: static !important;
+    box-shadow: none !important;
+    padding: 4px 6px !important;
+    white-space: normal !important;
+  }
+}

@@ -1,0 +1,3359 @@
+{
+  "babs": [
+    {
+      "kode": "I",
+      "nama": "I. Kelembagaan",
+      "urutan": 1
+    },
+    {
+      "kode": "II",
+      "nama": "II. Wilayah & Lingkungan",
+      "urutan": 2
+    },
+    {
+      "kode": "IV",
+      "nama": "IV. Prasarana & Sarana",
+      "urutan": 3
+    }
+  ],
+  "subbabs": [
+    {
+      "kode": "I.A",
+      "bab_kode": "I",
+      "nama": "I.A Legalitas Kepengurusan RW",
+      "owner_role_kode": "KASI_PEM",
+      "urutan": 1
+    },
+    {
+      "kode": "I.B",
+      "bab_kode": "I",
+      "nama": "I.B Personal Kepengurusan RW",
+      "owner_role_kode": "KASI_PEM",
+      "urutan": 2
+    },
+    {
+      "kode": "I.C",
+      "bab_kode": "I",
+      "nama": "I.C Personal Kepengurusan RT",
+      "owner_role_kode": "KASI_PEM",
+      "urutan": 3
+    },
+    {
+      "kode": "I.D",
+      "bab_kode": "I",
+      "nama": "I.D Organisasi Masyarakat / Kelompok",
+      "owner_role_kode": "KASI_KESOS",
+      "urutan": 4
+    },
+    {
+      "kode": "I.E",
+      "bab_kode": "I",
+      "nama": "I.E Kelembagaan Politik",
+      "owner_role_kode": "KASI_KESOS",
+      "urutan": 5
+    },
+    {
+      "kode": "I.F",
+      "bab_kode": "I",
+      "nama": "I.F Kelembagaan Ekonomi",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 6
+    },
+    {
+      "kode": "I.G",
+      "bab_kode": "I",
+      "nama": "I.G Lembaga Pendidikan",
+      "owner_role_kode": "KASI_KESOS",
+      "urutan": 7
+    },
+    {
+      "kode": "I.H",
+      "bab_kode": "I",
+      "nama": "I.H Kelembagaan Keamanan",
+      "owner_role_kode": "KASI_PEM",
+      "urutan": 8
+    },
+    {
+      "kode": "II.A",
+      "bab_kode": "II",
+      "nama": "II.A Luas Daerah",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 9
+    },
+    {
+      "kode": "II.B",
+      "bab_kode": "II",
+      "nama": "II.B Orbitas",
+      "owner_role_kode": "KASI_PEM",
+      "urutan": 10
+    },
+    {
+      "kode": "II.C",
+      "bab_kode": "II",
+      "nama": "II.C Sumber Daya Air",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 11
+    },
+    {
+      "kode": "IV.A.1.1",
+      "bab_kode": "IV",
+      "nama": "IV.A.1.1 Jalan Gang",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 12
+    },
+    {
+      "kode": "IV.A.1.2",
+      "bab_kode": "IV",
+      "nama": "IV.A.1.2 Jembatan",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 13
+    },
+    {
+      "kode": "IV.A.2",
+      "bab_kode": "IV",
+      "nama": "IV.A.2 Sarana Transportasi Darat",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 14
+    },
+    {
+      "kode": "IV.A.3",
+      "bab_kode": "IV",
+      "nama": "IV.A.3 Prasarana Transportasi Udara",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 15
+    },
+    {
+      "kode": "IV.B.1",
+      "bab_kode": "IV",
+      "nama": "IV.B.1 Telepon",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 16
+    },
+    {
+      "kode": "IV.B.2",
+      "bab_kode": "IV",
+      "nama": "IV.B.2 Radio/TV",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 17
+    },
+    {
+      "kode": "IV.C.1",
+      "bab_kode": "IV",
+      "nama": "IV.C.1 Jumlah Prasarana Air Bersih",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 18
+    },
+    {
+      "kode": "IV.C.2",
+      "bab_kode": "IV",
+      "nama": "IV.C.2 Kondisi",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 19
+    },
+    {
+      "kode": "IV.D",
+      "bab_kode": "IV",
+      "nama": "IV.D Prasarana Drainase",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 20
+    },
+    {
+      "kode": "IV.E",
+      "bab_kode": "IV",
+      "nama": "IV.E Prasarana Pemerintahan",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 21
+    },
+    {
+      "kode": "IV.F",
+      "bab_kode": "IV",
+      "nama": "IV.F Prasarana Peribadatan",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 22
+    },
+    {
+      "kode": "IV.G",
+      "bab_kode": "IV",
+      "nama": "IV.G Prasarana Olah Raga",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 23
+    },
+    {
+      "kode": "IV.H",
+      "bab_kode": "IV",
+      "nama": "IV.H Prasarana Kesehatan",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 24
+    },
+    {
+      "kode": "IV.I",
+      "bab_kode": "IV",
+      "nama": "IV.I Prasarana Pendidikan",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 25
+    },
+    {
+      "kode": "IV.J",
+      "bab_kode": "IV",
+      "nama": "IV.J Prasarana Penerangan",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 26
+    },
+    {
+      "kode": "IV.K",
+      "bab_kode": "IV",
+      "nama": "IV.K Prasarana Hiburan/Pariwisata",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 27
+    },
+    {
+      "kode": "IV.L",
+      "bab_kode": "IV",
+      "nama": "IV.L Prasarana TPS Umum",
+      "owner_role_kode": "KASI_EKBANG",
+      "urutan": 28
+    }
+  ],
+  "indikators": [
+    {
+      "kode": "I.A.01",
+      "subbab_kode": "I.A",
+      "label": "Jumlah SK Kepengurusan RW Aktif",
+      "satuan": "SK",
+      "tipe_input": "NUMBER",
+      "sumber": "TURUNAN",
+      "urutan": 1,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.B.01",
+      "subbab_kode": "I.B",
+      "label": "Jumlah Pengurus RW",
+      "satuan": "orang",
+      "tipe_input": "NUMBER",
+      "sumber": "TURUNAN",
+      "urutan": 2,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.C.01",
+      "subbab_kode": "I.C",
+      "label": "Jumlah Pengurus RT",
+      "satuan": "orang",
+      "tipe_input": "NUMBER",
+      "sumber": "TURUNAN",
+      "urutan": 3,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.D.01",
+      "subbab_kode": "I.D",
+      "label": "Karang Taruna",
+      "satuan": "unit / orang",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 10,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.D.02",
+      "subbab_kode": "I.D",
+      "label": "Posyandu",
+      "satuan": "unit / orang",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 11,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.D.03",
+      "subbab_kode": "I.D",
+      "label": "Kelompok Pengajian",
+      "satuan": "klmpk / orang",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 12,
+      "komponen": [
+        {
+          "kode": "kelompok",
+          "label": "kelompok",
+          "urutan": 1
+        },
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.D.04",
+      "subbab_kode": "I.D",
+      "label": "Kelompok Arisan",
+      "satuan": "klmpk / orang",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 13,
+      "komponen": [
+        {
+          "kode": "kelompok",
+          "label": "kelompok",
+          "urutan": 1
+        },
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.D.05",
+      "subbab_kode": "I.D",
+      "label": "Kelompok Relawan Kebencanaan",
+      "satuan": "klmpk / orang",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 14,
+      "komponen": [
+        {
+          "kode": "kelompok",
+          "label": "kelompok",
+          "urutan": 1
+        },
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.E.01",
+      "subbab_kode": "I.E",
+      "label": "1. Nama Partai Politik",
+      "satuan": "lokasi",
+      "tipe_input": "TEXT",
+      "sumber": "INPUT",
+      "urutan": 20,
+      "komponen": [
+        {
+          "kode": "nama_partai",
+          "label": "nama partai",
+          "urutan": 1
+        },
+        {
+          "kode": "lokasi_jalan",
+          "label": "lokasi jalan",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.E.02",
+      "subbab_kode": "I.E",
+      "label": "2. Nama Partai Politik",
+      "satuan": "lokasi",
+      "tipe_input": "TEXT",
+      "sumber": "INPUT",
+      "urutan": 21,
+      "komponen": [
+        {
+          "kode": "nama_partai",
+          "label": "nama partai",
+          "urutan": 1
+        },
+        {
+          "kode": "lokasi_jalan",
+          "label": "lokasi jalan",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.E.03",
+      "subbab_kode": "I.E",
+      "label": "3. Nama Partai Politik",
+      "satuan": "lokasi",
+      "tipe_input": "TEXT",
+      "sumber": "INPUT",
+      "urutan": 22,
+      "komponen": [
+        {
+          "kode": "nama_partai",
+          "label": "nama partai",
+          "urutan": 1
+        },
+        {
+          "kode": "lokasi_jalan",
+          "label": "lokasi jalan",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.01",
+      "subbab_kode": "I.F",
+      "label": "Jumlah Koperasi",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 30,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "anggota",
+          "label": "anggota",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.02",
+      "subbab_kode": "I.F",
+      "label": "Industri Makanan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 31,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.03",
+      "subbab_kode": "I.F",
+      "label": "Industri Meubeul",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 32,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.04",
+      "subbab_kode": "I.F",
+      "label": "Usaha Perdagangan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 33,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.05",
+      "subbab_kode": "I.F",
+      "label": "Warung Makan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 34,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.06",
+      "subbab_kode": "I.F",
+      "label": "Kios/Kelontong",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 35,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.07",
+      "subbab_kode": "I.F",
+      "label": "Bengkel",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 36,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.08",
+      "subbab_kode": "I.F",
+      "label": "Swalayan/Minimarket",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 37,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.09",
+      "subbab_kode": "I.F",
+      "label": "Percetakan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 38,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.10",
+      "subbab_kode": "I.F",
+      "label": "Sablon",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 39,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.11",
+      "subbab_kode": "I.F",
+      "label": "Konveksi",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 40,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.12",
+      "subbab_kode": "I.F",
+      "label": "Cafe",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 41,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.13",
+      "subbab_kode": "I.F",
+      "label": "Salon",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 42,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.14",
+      "subbab_kode": "I.F",
+      "label": "Barbershop",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 43,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "tenaga_kerja",
+          "label": "tenaga kerja",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.15",
+      "subbab_kode": "I.F",
+      "label": "Pasar Tradisional",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 44,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.F.16",
+      "subbab_kode": "I.F",
+      "label": "Pasar Kaget",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 45,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.01",
+      "subbab_kode": "I.G",
+      "label": "Jumlah PAUD/RA",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 50,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "guru",
+          "label": "guru",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.02",
+      "subbab_kode": "I.G",
+      "label": "TKQ",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 51,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "guru",
+          "label": "guru",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.03",
+      "subbab_kode": "I.G",
+      "label": "Jumlah SD/Sederajat",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 52,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "guru",
+          "label": "guru",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.04",
+      "subbab_kode": "I.G",
+      "label": "Jumlah SLTP/Sederajat",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 53,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "guru",
+          "label": "guru",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.05",
+      "subbab_kode": "I.G",
+      "label": "Jumlah SLTA/Sederajat",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 54,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "guru",
+          "label": "guru",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.06",
+      "subbab_kode": "I.G",
+      "label": "Perguruan Tinggi",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 55,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "dosen",
+          "label": "dosen",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.07",
+      "subbab_kode": "I.G",
+      "label": "Lembaga Pendidikan Keagamaan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 56,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "staf_pengajar",
+          "label": "staf pengajar",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.08",
+      "subbab_kode": "I.G",
+      "label": "Kursus Bahasa",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 57,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "staf_pengajar",
+          "label": "staf pengajar",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.09",
+      "subbab_kode": "I.G",
+      "label": "Kursus Montir",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 58,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "staf_pengajar",
+          "label": "staf pengajar",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.10",
+      "subbab_kode": "I.G",
+      "label": "Kursus Komputer",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 59,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "staf_pengajar",
+          "label": "staf pengajar",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.11",
+      "subbab_kode": "I.G",
+      "label": "Kursus Kecantikan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 60,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "staf_pengajar",
+          "label": "staf pengajar",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.12",
+      "subbab_kode": "I.G",
+      "label": "Kursus Rias Pengantin",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 61,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "staf_pengajar",
+          "label": "staf pengajar",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.G.13",
+      "subbab_kode": "I.G",
+      "label": "Kursus Las",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 62,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "staf_pengajar",
+          "label": "staf pengajar",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.H.01",
+      "subbab_kode": "I.H",
+      "label": "Jumlah Pos Keamanan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 70,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.H.02",
+      "subbab_kode": "I.H",
+      "label": "Jumlah Linmas",
+      "satuan": "orang",
+      "tipe_input": "NUMBER",
+      "sumber": "TURUNAN",
+      "urutan": 71,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.H.03",
+      "subbab_kode": "I.H",
+      "label": "Jumlah Satpam",
+      "satuan": "orang",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 72,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.H.04",
+      "subbab_kode": "I.H",
+      "label": "Jumlah CCTV",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 73,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.H.05",
+      "subbab_kode": "I.H",
+      "label": "Jumlah Cermin Tikung",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 74,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.H.06",
+      "subbab_kode": "I.H",
+      "label": "Titik Rawan Kejahatan",
+      "satuan": "titik",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 75,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.H.07",
+      "subbab_kode": "I.H",
+      "label": "Jumlah Alat Pemadam Api Ringan (APAR)",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 76,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.H.08",
+      "subbab_kode": "I.H",
+      "label": "Jumlah Sprinkle Warga (KOJING)",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 77,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "I.H.09",
+      "subbab_kode": "I.H",
+      "label": "Jumlah Titik Lokasi Sumber Air",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 78,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.A.01",
+      "subbab_kode": "II.A",
+      "label": "Luas Permukiman",
+      "satuan": "m2",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 80,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.A.02",
+      "subbab_kode": "II.A",
+      "label": "Luas Kuburan",
+      "satuan": "m2",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 81,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.A.03",
+      "subbab_kode": "II.A",
+      "label": "Luas Pertanian",
+      "satuan": "m2",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 82,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.A.04",
+      "subbab_kode": "II.A",
+      "label": "Luas Taman",
+      "satuan": "m2",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 83,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.A.05",
+      "subbab_kode": "II.A",
+      "label": "Luas Perkantoran",
+      "satuan": "m2",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 84,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.A.06",
+      "subbab_kode": "II.A",
+      "label": "Luas Prasarana Umum Lainnya",
+      "satuan": "m2",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 85,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.A.07",
+      "subbab_kode": "II.A",
+      "label": "Jumlah Titik Parkir",
+      "satuan": "titik",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 86,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.B.01",
+      "subbab_kode": "II.B",
+      "label": "Jumlah Sungai / Kali yang Melalui",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 90,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.B.02",
+      "subbab_kode": "II.B",
+      "label": "Nama Sungai / Kali yang Melintas",
+      "satuan": "nama",
+      "tipe_input": "TEXT",
+      "sumber": "INPUT",
+      "urutan": 91,
+      "komponen": [
+        {
+          "kode": "nama",
+          "label": "nama",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.B.03",
+      "subbab_kode": "II.B",
+      "label": "Status Kerawanan Banjir (Rawan / Bebas Banjir)",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 92,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "BEBAS BANJIR",
+          "urutan": 1
+        },
+        {
+          "nilai": "RAWAN BANJIR",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "II.C.01",
+      "subbab_kode": "II.C",
+      "label": "Air Minum — Sumur Gali",
+      "satuan": "unit / KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 95,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "pengguna_kk",
+          "label": "pengguna kk",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.02",
+      "subbab_kode": "II.C",
+      "label": "Air Minum — Sumur Pompa",
+      "satuan": "unit / KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 96,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "pengguna_kk",
+          "label": "pengguna kk",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.03",
+      "subbab_kode": "II.C",
+      "label": "Air Minum — Hidran Umum",
+      "satuan": "unit / KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 97,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "pengguna_kk",
+          "label": "pengguna kk",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.04",
+      "subbab_kode": "II.C",
+      "label": "Air Minum — PDAM",
+      "satuan": "unit / KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 98,
+      "komponen": [
+        {
+          "kode": "unit",
+          "label": "unit",
+          "urutan": 1
+        },
+        {
+          "kode": "pengguna_kk",
+          "label": "pengguna kk",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.05",
+      "subbab_kode": "II.C",
+      "label": "Kualitas Air Minum — Sumur Gali",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 99,
+      "komponen": [
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 1
+        },
+        {
+          "kode": "kurang_baik",
+          "label": "kurang baik",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.06",
+      "subbab_kode": "II.C",
+      "label": "Kualitas Air Minum — Sumur Pompa",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 100,
+      "komponen": [
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 1
+        },
+        {
+          "kode": "kurang_baik",
+          "label": "kurang baik",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.07",
+      "subbab_kode": "II.C",
+      "label": "Kualitas Air Minum — Hidran Umum",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 101,
+      "komponen": [
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 1
+        },
+        {
+          "kode": "kurang_baik",
+          "label": "kurang baik",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.08",
+      "subbab_kode": "II.C",
+      "label": "Kualitas Air Minum — PDAM",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 102,
+      "komponen": [
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 1
+        },
+        {
+          "kode": "kurang_baik",
+          "label": "kurang baik",
+          "urutan": 2
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.09",
+      "subbab_kode": "II.C",
+      "label": "Sumur Resapan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 103,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.10",
+      "subbab_kode": "II.C",
+      "label": "Taman",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 104,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "II.C.11",
+      "subbab_kode": "II.C",
+      "label": "Udara",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 105,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "SEHAT",
+          "urutan": 1
+        },
+        {
+          "nilai": "KURANG SEHAT",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.A.01",
+      "subbab_kode": "IV.A.1.1",
+      "label": "Jalan di Aspal",
+      "satuan": "meter",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 100,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.A.02",
+      "subbab_kode": "IV.A.1.1",
+      "label": "Jalan Konblok",
+      "satuan": "meter",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 101,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.A.03",
+      "subbab_kode": "IV.A.1.1",
+      "label": "Jalan Tanah",
+      "satuan": "meter",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 102,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.A.04",
+      "subbab_kode": "IV.A.1.2",
+      "label": "Jembatan Beton",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 103,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.A.05",
+      "subbab_kode": "IV.A.1.2",
+      "label": "Jembatan Besi",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 104,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.A.06",
+      "subbab_kode": "IV.A.1.2",
+      "label": "Jembatan Kayu",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 105,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        },
+        {
+          "kode": "baik",
+          "label": "baik",
+          "urutan": 2
+        },
+        {
+          "kode": "rusak",
+          "label": "rusak",
+          "urutan": 3
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.A.07",
+      "subbab_kode": "IV.A.2",
+      "label": "Dilalui Angkot",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 106,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.A.08",
+      "subbab_kode": "IV.A.2",
+      "label": "Dilalui Bus",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 107,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.A.09",
+      "subbab_kode": "IV.A.2",
+      "label": "Dilalui Becak",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 108,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.A.10",
+      "subbab_kode": "IV.A.2",
+      "label": "Dilalui Ojeg",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 109,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.A.11",
+      "subbab_kode": "IV.A.2",
+      "label": "Dilalui Kereta Api",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 110,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.A.12",
+      "subbab_kode": "IV.A.3",
+      "label": "Lapangan Terbang Perintis",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 111,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.A.13",
+      "subbab_kode": "IV.A.3",
+      "label": "Lapangan Terbang",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 112,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.A.14",
+      "subbab_kode": "IV.A.3",
+      "label": "Helipad",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 113,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.B.01",
+      "subbab_kode": "IV.B.1",
+      "label": "Telepon Umum",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 115,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.B.02",
+      "subbab_kode": "IV.B.1",
+      "label": "Wartel",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 116,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.B.03",
+      "subbab_kode": "IV.B.1",
+      "label": "Warnet",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 117,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.B.04",
+      "subbab_kode": "IV.B.1",
+      "label": "Jumlah Pelanggan Telepon",
+      "satuan": "Pelanggan",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 118,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.B.05",
+      "subbab_kode": "IV.B.2",
+      "label": "TV Umum",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 119,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.B.06",
+      "subbab_kode": "IV.B.2",
+      "label": "Jumlah TV",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 120,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.B.07",
+      "subbab_kode": "IV.B.2",
+      "label": "Jumlah Parabola",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 121,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.01",
+      "subbab_kode": "IV.C.1",
+      "label": "Sumur Pompa",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 122,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.02",
+      "subbab_kode": "IV.C.1",
+      "label": "Sumur Gali",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 123,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.03",
+      "subbab_kode": "IV.C.1",
+      "label": "Hidran Umum",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 124,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.04",
+      "subbab_kode": "IV.C.1",
+      "label": "Jumlah MCK",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 125,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.05",
+      "subbab_kode": "IV.C.1",
+      "label": "Jumlah PAM",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 126,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.06",
+      "subbab_kode": "IV.C.1",
+      "label": "Pengguna Air Sumur Gali",
+      "satuan": "KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 127,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.07",
+      "subbab_kode": "IV.C.1",
+      "label": "Pengguna Hidran Umum",
+      "satuan": "KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 128,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.08",
+      "subbab_kode": "IV.C.1",
+      "label": "Pengguna Sumur Pompa",
+      "satuan": "KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 129,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.09",
+      "subbab_kode": "IV.C.1",
+      "label": "Pengguna Perpipaan",
+      "satuan": "KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 130,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.10",
+      "subbab_kode": "IV.C.1",
+      "label": "Pengguna PAM",
+      "satuan": "KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 131,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.11",
+      "subbab_kode": "IV.C.1",
+      "label": "Pengguna MCK",
+      "satuan": "KK",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 132,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.12",
+      "subbab_kode": "IV.C.2",
+      "label": "Sumur Pompa",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 133,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.13",
+      "subbab_kode": "IV.C.2",
+      "label": "Jumlah Hidran Umum",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 134,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.C.14",
+      "subbab_kode": "IV.C.2",
+      "label": "MCK",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 135,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.D.01",
+      "subbab_kode": "IV.D",
+      "label": "Saluran drainase/saluran pembuangan air limbah",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 135,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.D.02",
+      "subbab_kode": "IV.D",
+      "label": "Kondisi drainase/saluran pembuangan air limbah",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 136,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Rusak",
+          "urutan": 1
+        },
+        {
+          "nilai": "Baik",
+          "urutan": 2
+        },
+        {
+          "nilai": "Kurang Memadai",
+          "urutan": 3
+        }
+      ]
+    },
+    {
+      "kode": "IV.E.01",
+      "subbab_kode": "IV.E",
+      "label": "Kantor RW",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 140,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.E.02",
+      "subbab_kode": "IV.E",
+      "label": "Kepemilikan",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 141,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Milik Pemerintah",
+          "urutan": 1
+        },
+        {
+          "nilai": "Swadaya Masyarakat",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.F.01",
+      "subbab_kode": "IV.F",
+      "label": "Jumlah Masjid",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 145,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.F.02",
+      "subbab_kode": "IV.F",
+      "label": "Jumlah Langgar/Surau/Mushola",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 146,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.F.03",
+      "subbab_kode": "IV.F",
+      "label": "Jumlah Gereja Kristen",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 147,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.F.04",
+      "subbab_kode": "IV.F",
+      "label": "Jumlah Gereja Khatolik",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 148,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.F.05",
+      "subbab_kode": "IV.F",
+      "label": "Jumlah Wihara",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 149,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.F.06",
+      "subbab_kode": "IV.F",
+      "label": "Jumlah Pura",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 150,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.G.01",
+      "subbab_kode": "IV.G",
+      "label": "Lapangan Sepak Bola",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 155,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.G.02",
+      "subbab_kode": "IV.G",
+      "label": "Lapangan Bulu Tangkis",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 156,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.G.03",
+      "subbab_kode": "IV.G",
+      "label": "Lapangan Voli",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 157,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.G.04",
+      "subbab_kode": "IV.G",
+      "label": "Lapangan Golf",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 158,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.G.05",
+      "subbab_kode": "IV.G",
+      "label": "Pacuan Kuda",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 159,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.G.06",
+      "subbab_kode": "IV.G",
+      "label": "Lapangan Basket",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 160,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.G.07",
+      "subbab_kode": "IV.G",
+      "label": "Lapangan Tenis Lapangan",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 161,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.G.08",
+      "subbab_kode": "IV.G",
+      "label": "Lapangan Tenis Meja",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 162,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.G.09",
+      "subbab_kode": "IV.G",
+      "label": "Lapangan Futsal",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 163,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.01",
+      "subbab_kode": "IV.H",
+      "label": "Rumah Sakit Umum",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 165,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.02",
+      "subbab_kode": "IV.H",
+      "label": "Puskesmas",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 166,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.03",
+      "subbab_kode": "IV.H",
+      "label": "Puskesmas Pembantu",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 167,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.04",
+      "subbab_kode": "IV.H",
+      "label": "Poliklinik/Balai Pengobatan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 168,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.05",
+      "subbab_kode": "IV.H",
+      "label": "Apotik",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 169,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.06",
+      "subbab_kode": "IV.H",
+      "label": "Posyandu",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 170,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.07",
+      "subbab_kode": "IV.H",
+      "label": "Toko Obat",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 171,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.08",
+      "subbab_kode": "IV.H",
+      "label": "Tempat Dokter Praktek",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 172,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.09",
+      "subbab_kode": "IV.H",
+      "label": "Akupuntur",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 173,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.H.10",
+      "subbab_kode": "IV.H",
+      "label": "Sinshe",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 174,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.I.01",
+      "subbab_kode": "IV.I",
+      "label": "Perguruan Tinggi",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 175,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.I.02",
+      "subbab_kode": "IV.I",
+      "label": "SLTA/Sederajat",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 176,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.I.03",
+      "subbab_kode": "IV.I",
+      "label": "SLTP/Sederajat",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 177,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.I.04",
+      "subbab_kode": "IV.I",
+      "label": "SD/Sederajat",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 178,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.I.05",
+      "subbab_kode": "IV.I",
+      "label": "TK",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 179,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.I.06",
+      "subbab_kode": "IV.I",
+      "label": "Lembaga Pendidikan Keagamaan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 180,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.I.07",
+      "subbab_kode": "IV.I",
+      "label": "Perpustakaan",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 181,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.I.08",
+      "subbab_kode": "IV.I",
+      "label": "Laboratorium",
+      "satuan": "unit",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 182,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.J.01",
+      "subbab_kode": "IV.J",
+      "label": "Lampu Penerangan Gang",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 185,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    },
+    {
+      "kode": "IV.J.02",
+      "subbab_kode": "IV.J",
+      "label": "Kondisi",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 186,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Mati",
+          "urutan": 1
+        },
+        {
+          "nilai": "Rusak",
+          "urutan": 2
+        },
+        {
+          "nilai": "Baik",
+          "urutan": 3
+        }
+      ]
+    },
+    {
+      "kode": "IV.K.01",
+      "subbab_kode": "IV.K",
+      "label": "Hotel Bintang 5",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 190,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.02",
+      "subbab_kode": "IV.K",
+      "label": "Hotel Bintang 4",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 191,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.03",
+      "subbab_kode": "IV.K",
+      "label": "Hotel Bintang 3",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 192,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.04",
+      "subbab_kode": "IV.K",
+      "label": "Hotel Bintang 2",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 193,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.05",
+      "subbab_kode": "IV.K",
+      "label": "Hotel Bintang 1",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 194,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.06",
+      "subbab_kode": "IV.K",
+      "label": "Hotel Melati",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 195,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.07",
+      "subbab_kode": "IV.K",
+      "label": "Diskotik",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 196,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.08",
+      "subbab_kode": "IV.K",
+      "label": "Bilyar",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 197,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.09",
+      "subbab_kode": "IV.K",
+      "label": "Karaoke",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 198,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.10",
+      "subbab_kode": "IV.K",
+      "label": "Museum",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 199,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.K.11",
+      "subbab_kode": "IV.K",
+      "label": "Restoran",
+      "satuan": "buah",
+      "tipe_input": "NUMBER",
+      "sumber": "INPUT",
+      "urutan": 200,
+      "komponen": [
+        {
+          "kode": "jumlah",
+          "label": "jumlah",
+          "urutan": 1
+        }
+      ],
+      "opsi": []
+    },
+    {
+      "kode": "IV.L.01",
+      "subbab_kode": "IV.L",
+      "label": "Prasarana TPS Umum",
+      "satuan": "status",
+      "tipe_input": "ENUM",
+      "sumber": "INPUT",
+      "urutan": 205,
+      "komponen": [
+        {
+          "kode": "status",
+          "label": "status",
+          "urutan": 1
+        }
+      ],
+      "opsi": [
+        {
+          "nilai": "Ada",
+          "urutan": 1
+        },
+        {
+          "nilai": "Tidak Ada",
+          "urutan": 2
+        }
+      ]
+    }
+  ]
+}
