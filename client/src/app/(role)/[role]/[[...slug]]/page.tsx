@@ -229,8 +229,8 @@ export default function DynamicRolePage() {
     return (
       <PotensiForm
         key="potensi-keamanan"
-        eyebrow="DATA POTENSI · BAB I.H"
-        title="Kelembagaan Keamanan (I.H)"
+        eyebrow="DATA POTENSI"
+        title="Kelembagaan Keamanan"
         subtitle="Input kondisi Pos Keamanan, CCTV, Cermin Tikung, APAR, KOJING, Satpam, serta agregasi otomatis Linmas per RW/RT."
         subbabPrefixes={["I.H"]}
       />
@@ -240,8 +240,8 @@ export default function DynamicRolePage() {
     return (
       <PotensiForm
         key="potensi-orbitas"
-        eyebrow="DATA POTENSI · BAB II.B"
-        title="Orbitas — Sungai & Kerawanan Banjir (II.B)"
+        eyebrow="DATA POTENSI"
+        title="Orbitas — Sungai & Kerawanan Banjir"
         subtitle="Input jumlah sungai/kali, nama sungai/kali yang melintas, dan status kerawanan banjir per RW/RT."
         subbabPrefixes={["II.B"]}
       />
@@ -274,8 +274,8 @@ export default function DynamicRolePage() {
     return (
       <PotensiForm
         key="potensi-ekonomi"
-        eyebrow="DATA POTENSI · BAB I.F"
-        title="Kelembagaan Ekonomi (I.F)"
+        eyebrow="DATA POTENSI"
+        title="Kelembagaan Ekonomi"
         subtitle="Input jumlah unit, anggota koperasi, dan tenaga kerja pada 16 jenis usaha kelembagaan ekonomi per RW/RT."
         subbabPrefixes={["I.F"]}
       />
@@ -285,8 +285,8 @@ export default function DynamicRolePage() {
     return (
       <PotensiForm
         key="potensi-luas-daerah"
-        eyebrow="DATA POTENSI · BAB II.A"
-        title="Luas Daerah (II.A)"
+        eyebrow="DATA POTENSI"
+        title="Luas Daerah"
         subtitle="Input luas wilayah menurut penggunaan lahan dan titik parkir per RW/RT."
         subbabPrefixes={["II.A"]}
       />
@@ -296,8 +296,8 @@ export default function DynamicRolePage() {
     return (
       <PotensiForm
         key="potensi-sda"
-        eyebrow="DATA POTENSI · BAB II.C"
-        title="Sumber Daya Air (II.C)"
+        eyebrow="DATA POTENSI"
+        title="Sumber Daya Air"
         subtitle="Input sarana air minum, kualitas air minum, sumur resapan, serta taman dan kualitas udara per RW/RT."
         subbabPrefixes={["II.C"]}
         segments={SDA_SEGMENTS}
@@ -308,8 +308,8 @@ export default function DynamicRolePage() {
     return (
       <PotensiForm
         key="potensi-prasarana"
-        eyebrow="DATA POTENSI · BAB IV.A–L"
-        title="Prasarana & Sarana (IV.A–L)"
+        eyebrow="DATA POTENSI"
+        title="Prasarana & Sarana"
         subtitle="Input 12 bidang prasarana & sarana fisik beserta kondisi baik/rusak per RW/RT."
         subbabPrefixes={["IV."]}
         segments={PRASARANA_SEGMENTS}
@@ -365,8 +365,8 @@ export default function DynamicRolePage() {
     return (
       <PotensiForm
         key="potensi-ormas"
-        eyebrow="DATA POTENSI · BAB I.D"
-        title="Ormas / Kelompok (I.D)"
+        eyebrow="DATA POTENSI"
+        title="Ormas / Kelompok"
         subtitle="Input jumlah unit/kelompok dan anggota Karang Taruna, Posyandu, Pengajian, Arisan, dan Relawan Kebencanaan per RW/RT."
         subbabPrefixes={["I.D"]}
       />
@@ -376,8 +376,8 @@ export default function DynamicRolePage() {
     return (
       <PotensiForm
         key="potensi-politik"
-        eyebrow="DATA POTENSI · BAB I.E"
-        title="Kelembagaan Politik (I.E)"
+        eyebrow="DATA POTENSI"
+        title="Kelembagaan Politik"
         subtitle="Input nama partai politik dan lokasi jalan sekretariat per RW/RT (kosong = NIHIL)."
         subbabPrefixes={["I.E"]}
       />
@@ -387,8 +387,8 @@ export default function DynamicRolePage() {
     return (
       <PotensiForm
         key="potensi-pendidikan"
-        eyebrow="DATA POTENSI · BAB I.G"
-        title="Lembaga Pendidikan (I.G)"
+        eyebrow="DATA POTENSI"
+        title="Lembaga Pendidikan"
         subtitle="Input jumlah unit dan tenaga pengajar/guru/dosen pada 13 jenis lembaga pendidikan per RW/RT."
         subbabPrefixes={["I.G"]}
       />

@@ -287,10 +287,10 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
         <div className="print-hidden flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 className="text-base font-bold text-foreground">
-              Laporan Penduduk Model A.1 – UMUR
+              Laporan Bulanan Penduduk
             </h2>
             <p className="text-xs text-muted-foreground">
-              Rekap otomatis sesuai format resmi kelurahan (Model A.1, A.2, B. Pengurus &amp; Linmas, LAMPID, Golongan Agama, PDMP, Kelompok Umur, Buku Perkembangan, dan Profil RW).
+              Rekap data penduduk tetap, penduduk sementara, pengurus &amp; Linmas, LAMPID, golongan agama, pendidikan &amp; mata pencaharian, kelompok umur, buku perkembangan, dan profil RW.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
@@ -320,9 +320,9 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
       <div className="print-hidden flex flex-wrap gap-1.5 rounded-xl border border-border bg-surface p-1 shadow-xs">
         {(
           [
-            { id: "A1", label: "A.1 (Penduduk Tetap)" },
-            { id: "A2", label: "A.2 (Penduduk Sementara)" },
-            { id: "PENGURUS_LINMAS", label: "B. Pengurus & Linmas" },
+            { id: "A1", label: "Penduduk Tetap" },
+            { id: "A2", label: "Penduduk Sementara" },
+            { id: "PENGURUS_LINMAS", label: "Pengurus & Linmas" },
             { id: "LAMPID", label: "LAMPID" },
             { id: "AGAMA", label: "Golongan Agama" },
             { id: "PDMP", label: "PDMP" },

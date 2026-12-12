@@ -8,6 +8,13 @@ export type AppDatabase = PostgresJsDatabase<typeof schema>;
 let currentDb: AppDatabase | null = null;
 let currentSqlClient: postgres.Sql | null = null;
 
+export function isSqlLogEnabled(): boolean {
+  if (Bun.env.NODE_ENV === "test") return false;
+  if (Bun.env.LOG_SQL === "false") return false;
+  if (Bun.env.LOG_SQL === "true") return true;
+  return Bun.env.NODE_ENV !== "production";
+}
+
 function createDefaultDb(): AppDatabase {
   const connectionString =
     Bun.env.DATABASE_URL ??
@@ -15,10 +22,7 @@ function createDefaultDb(): AppDatabase {
   currentSqlClient = postgres(connectionString);
   return drizzle(currentSqlClient, {
     schema,
-    logger:
-      Bun.env.LOG_SQL === "true" && Bun.env.NODE_ENV !== "test"
-        ? createDrizzleLogger()
-        : false,
+    logger: isSqlLogEnabled() ? createDrizzleLogger() : false,
   });
 }
 

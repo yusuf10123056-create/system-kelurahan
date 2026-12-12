@@ -108,7 +108,7 @@ export const ROLE_DEFINITIONS: Record<RoleCode, RoleDefinition> = {
     usernameDemo: "kasiekbang",
     namaDemo: "Kasi Ekonomi & Pembangunan",
     inisial: "E",
-    deskripsi: "Perencanaan bidang Ekbang, Potensi kelembagaan ekonomi (I.F) & prasarana/sarana (IV.A–L), serta analisis prasarana.",
+    deskripsi: "Perencanaan bidang Ekbang, Potensi kelembagaan ekonomi & prasarana/sarana, serta analisis prasarana.",
     badgeColor: "success",
   },
   KASI_KESOS: {
@@ -119,7 +119,7 @@ export const ROLE_DEFINITIONS: Record<RoleCode, RoleDefinition> = {
     usernameDemo: "kasikesos",
     namaDemo: "Kasi Kesejahteraan Sosial",
     inisial: "KS",
-    deskripsi: "Perencanaan bidang Kesos, Potensi ormas & pendidikan (I.D, I.G), analisis SDM turunan penduduk, dan laporan seksi.",
+    deskripsi: "Perencanaan bidang Kesos, Potensi ormas & pendidikan, analisis SDM turunan penduduk, dan laporan seksi.",
     badgeColor: "warning",
   },
 };
@@ -556,7 +556,7 @@ export const ROLE_MENUS: Record<RoleCode, RoleMenuConfig> = {
         items: [
           {
             id: "kasiekbang-ekonomi",
-            label: "Kelembagaan Ekonomi (I.F)",
+            label: "Kelembagaan Ekonomi",
             href: "/kasiekbang/potensi/ekonomi",
             icon: "Store",
             module: "potensi_sendiri",
@@ -580,7 +580,7 @@ export const ROLE_MENUS: Record<RoleCode, RoleMenuConfig> = {
           },
           {
             id: "kasiekbang-prasarana",
-            label: "Prasarana & Sarana (IV.A–L)",
+            label: "Prasarana & Sarana",
             href: "/kasiekbang/potensi/prasarana",
             icon: "Building2",
             module: "potensi_sendiri",
@@ -704,7 +704,7 @@ export const ROLE_MENUS: Record<RoleCode, RoleMenuConfig> = {
         items: [
           {
             id: "kasikesos-ormas",
-            label: "Ormas / Kelompok (I.D)",
+            label: "Ormas / Kelompok",
             href: "/kasikesos/potensi/ormas",
             icon: "Users",
             module: "potensi_sendiri",
@@ -712,7 +712,7 @@ export const ROLE_MENUS: Record<RoleCode, RoleMenuConfig> = {
           },
           {
             id: "kasikesos-politik",
-            label: "Kelembagaan Politik (I.E)",
+            label: "Kelembagaan Politik",
             href: "/kasikesos/potensi/politik",
             icon: "Landmark",
             module: "potensi_sendiri",
@@ -720,7 +720,7 @@ export const ROLE_MENUS: Record<RoleCode, RoleMenuConfig> = {
           },
           {
             id: "kasikesos-pendidikan",
-            label: "Lembaga Pendidikan (I.G)",
+            label: "Lembaga Pendidikan",
             href: "/kasikesos/potensi/pendidikan",
             icon: "GraduationCap",
             module: "potensi_sendiri",

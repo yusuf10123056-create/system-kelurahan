@@ -124,7 +124,7 @@ export function BerandaRoleView({ role }: { role: RoleCode }) {
           },
           {
             label: "Analisis Prasarana",
-            value: "IV.A–L",
+            value: "Lihat Analisis",
             href: "/kasiekbang/analisis-prasarana",
           },
         ];
@@ -144,7 +144,7 @@ export function BerandaRoleView({ role }: { role: RoleCode }) {
           },
           {
             label: "Lembaga & Ormas",
-            value: "I.D & I.G",
+            value: "Lihat Data",
             href: "/kasikesos/potensi/ormas",
           },
         ];

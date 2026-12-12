@@ -229,7 +229,7 @@ export const serverLogger = {
     console.log(`${paint("URL     :", ANSI.gray, useColor)} ${paint(url, ANSI.green, useColor)}`);
     console.log(`${paint("Mode    :", ANSI.gray, useColor)} ${env}`);
     console.log(
-      `${paint("SQL Log :", ANSI.gray, useColor)} ${sqlEnabled ? "aktif (LOG_SQL=true)" : "nonaktif (set LOG_SQL=true untuk debug SQL)"}`
+      `${paint("SQL Log :", ANSI.gray, useColor)} ${sqlEnabled ? "aktif (set LOG_SQL=false untuk menonaktifkan)" : "nonaktif (set LOG_SQL=true untuk mengaktifkan)"}`
     );
     console.log(rule);
   },

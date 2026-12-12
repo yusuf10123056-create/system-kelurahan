@@ -112,7 +112,7 @@ function AnalisisPrasaranaInner() {
         title="Analisis Kondisi Prasarana & Sarana"
         subtitle={
           latestPeriode
-            ? `Ringkasan kondisi baik vs rusak (IV.A–L) pada periode ${latestPeriode.tahun} Semester ${latestPeriode.semester}.`
+            ? `Ringkasan kondisi baik vs rusak pada periode ${latestPeriode.tahun} Semester ${latestPeriode.semester}.`
             : "Ringkasan prasarana kondisi baik vs rusak sebagai dasar usulan program kerja."
         }
       />
@@ -127,7 +127,7 @@ function AnalisisPrasaranaInner() {
         <Card>
           <CardHeader className="pb-2">
             <CardTitle className="text-sm font-semibold">
-              Kondisi Baik vs Rusak per Bidang (IV.A–L)
+              Kondisi Baik vs Rusak per Bidang
             </CardTitle>
           </CardHeader>
           <CardContent className="h-72">
@@ -137,7 +137,7 @@ function AnalisisPrasaranaInner() {
               </div>
             ) : summary.subbabRows.length === 0 ? (
               <div className="flex h-full items-center justify-center text-xs text-muted-foreground">
-                Belum ada data Potensi IV.A–L pada periode aktif.
+                Belum ada data prasarana pada periode aktif.
               </div>
             ) : (
               <ResponsiveContainer width="100%" height="100%">

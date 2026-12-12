@@ -111,12 +111,12 @@ export function RekapPotensiPemView() {
   const handleExportCsv = () => {
     const headers = [
       "RW",
-      "STATUS LEGALITAS SK (I.A)",
+      "STATUS LEGALITAS SK",
       "NOMOR SK TERBARU",
       "MASA BAKTI",
-      "PENGURUS RW (I.B)",
+      "PENGURUS RW",
       "JUMLAH RT",
-      "PENGURUS RT (I.C)",
+      "PENGURUS RT",
       "TOTAL PERSONAL",
     ];
     const lines = [

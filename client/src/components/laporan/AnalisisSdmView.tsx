@@ -23,32 +23,32 @@ export type { SdmDimensi };
 
 const DIMENSI_META: Record<SdmDimensi, { title: string; subtitle: string }> = {
   umur: {
-    title: "Potensi Sumber Daya Manusia — Umur (III.A)",
+    title: "Analisis Sumber Daya Manusia — Umur",
     subtitle:
       "Agregat penduduk aktif per usia tunggal (< 1 Tahun s.d. > 60 Tahun) sesuai data penduduk.",
   },
   pendidikan: {
-    title: "Potensi Sumber Daya Manusia — Pendidikan (III.B)",
+    title: "Analisis Sumber Daya Manusia — Pendidikan",
     subtitle:
       "Agregat penduduk aktif menurut 24 kategori status dan jenjang pendidikan.",
   },
   disabilitas: {
-    title: "Potensi Sumber Daya Manusia — Cacat Mental & Fisik (III.C)",
+    title: "Analisis Sumber Daya Manusia — Disabilitas",
     subtitle:
       "Agregat penduduk aktif penyandang disabilitas dikelompokkan per Cacat Fisik dan Cacat Mental.",
   },
   "tenaga-kerja": {
-    title: "Potensi Sumber Daya Manusia — Tenaga Kerja (III.D)",
+    title: "Analisis Sumber Daya Manusia — Tenaga Kerja",
     subtitle:
       "Agregat penduduk aktif usia 15 - 60 tahun, Ibu Rumah Tangga, dan penduduk masih sekolah.",
   },
   "mata-pencaharian": {
-    title: "Potensi Sumber Daya Manusia — Mata Pencaharian Pokok (III.E)",
+    title: "Analisis Sumber Daya Manusia — Mata Pencaharian Pokok",
     subtitle:
       "Agregat 25 mata pencaharian pokok penduduk aktif melalui relasi pekerjaan → mata pencaharian.",
   },
   agama: {
-    title: "Analisis SDM — Agama (III.F)",
+    title: "Analisis Sumber Daya Manusia — Agama",
     subtitle: "Agregat penduduk aktif menurut agama.",
   },
 };
