@@ -5,6 +5,7 @@ import type { ColumnDef } from "@tanstack/react-table";
 import { Download, Pencil, Plus, Printer, Trash2 } from "lucide-react";
 import { useUrlPagination } from "@/lib/hooks/useUrlPagination";
 import { INSTANSI_CONFIG } from "@/lib/config/instansi";
+import { printOfficialTableDocument } from "@/lib/print-official";
 import { canUser, useAuthMe } from "@/lib/api/auth-api";
 import {
   useBukuKejadianList,
@@ -539,7 +540,31 @@ function BukuKejadianInner() {
               <Button
                 type="button"
                 variant="outline"
-                onClick={() => window.print()}
+                onClick={() =>
+                  printOfficialTableDocument({
+                    title: "Buku Kejadian / Trantibum",
+                    subtitle: `Pencatatan peristiwa keamanan, ketertiban, dan bencana — ${INSTANSI_CONFIG.namaKelurahan}`,
+                    columns: [
+                      { key: "tanggal", label: "Tanggal", type: "date" },
+                      { key: "jam", label: "Jam", align: "center" },
+                      { key: "wilayah", label: "RW / RT", align: "center" },
+                      { key: "lokasi", label: "Lokasi" },
+                      { key: "jenis", label: "Jenis Kejadian" },
+                      { key: "korban", label: "Korban Jiwa" },
+                      { key: "upaya", label: "Upaya Penanggulangan" },
+                    ],
+                    rows: rows.map((r) => ({
+                      tanggal: r.tanggal,
+                      jam: r.jam,
+                      wilayah: `RW ${r.rw_no} / RT ${r.rt_no}`,
+                      lokasi: r.lokasi,
+                      jenis: r.jenis_kejadian_nama,
+                      korban: r.korban_jiwa ?? "-",
+                      upaya: r.upaya_penanggulangan,
+                    })),
+                    orientation: "landscape",
+                  })
+                }
                 disabled={rows.length === 0}
               >
                 <Printer className="h-4 w-4" />

@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import type { ColumnDef } from "@tanstack/react-table";
 import { Download, Pencil, Plus, Printer, Trash2 } from "lucide-react";
 import { INSTANSI_CONFIG } from "@/lib/config/instansi";
+import { printOfficialTableDocument } from "@/lib/print-official";
 import { canUser, useAuthMe } from "@/lib/api/auth-api";
 import {
   useCreateProyek,
@@ -593,7 +594,35 @@ function ProyekInner() {
               <Button
                 type="button"
                 variant="outline"
-                onClick={() => window.print()}
+                onClick={() =>
+                  printOfficialTableDocument({
+                    title: `Buku Daftar Proyek ${INSTANSI_CONFIG.namaKelurahan}`,
+                    subtitle: `Daftar proyek pembangunan fisik dan sumber pembiayaan — ${INSTANSI_CONFIG.namaKelurahan}`,
+                    columns: [
+                      { key: "tahun", label: "Tahun", align: "center" },
+                      { key: "wilayah", label: "RW / RT", align: "center" },
+                      { key: "jenis", label: "Jenis Proyek" },
+                      { key: "ukuran", label: "Ukuran" },
+                      { key: "sifat", label: "Sifat", align: "center" },
+                      { key: "apbd_prov", label: "APBD I", type: "currency" },
+                      { key: "apbd_kota", label: "APBD II", type: "currency" },
+                      { key: "swadaya", label: "Swadaya", type: "currency" },
+                      { key: "total", label: "Jumlah", type: "currency" },
+                    ],
+                    rows: rows.map((r) => ({
+                      tahun: r.tahun,
+                      wilayah: `RW ${r.rw_no} / RT ${r.rt_no}`,
+                      jenis: r.jenis_proyek,
+                      ukuran: r.ukuran,
+                      sifat: r.sifat_proyek,
+                      apbd_prov: r.apbd_prov,
+                      apbd_kota: r.apbd_kota,
+                      swadaya: r.swadaya,
+                      total: r.total_biaya,
+                    })),
+                    orientation: "landscape",
+                  })
+                }
                 disabled={rows.length === 0}
               >
                 <Printer className="h-4 w-4" />

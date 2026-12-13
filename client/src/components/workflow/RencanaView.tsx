@@ -3,6 +3,7 @@
 import * as React from "react";
 import type { ColumnDef } from "@tanstack/react-table";
 import { useUrlPagination } from "@/lib/hooks/useUrlPagination";
+import { printOfficialTableDocument } from "@/lib/print-official";
 import {
   CheckCircle2,
   Download,
@@ -651,7 +652,29 @@ function RencanaInner({
               <Button
                 type="button"
                 variant="outline"
-                onClick={() => window.print()}
+                onClick={() =>
+                  printOfficialTableDocument({
+                    title: titleLabel,
+                    subtitle: `Daftar ${titleLabel} — Filter aktif`,
+                    columns: [
+                      { key: "bidang", label: "Bidang" },
+                      { key: "nama", label: "Nama" },
+                      { key: "penanggung_jawab", label: "Penanggung Jawab" },
+                      { key: "anggaran", label: "Anggaran", type: "currency" },
+                      { key: "lokasi", label: "Lokasi" },
+                      { key: "status", label: "Status", align: "center" },
+                    ],
+                    rows: rows.map((r) => ({
+                      bidang: r.bidang,
+                      nama: r.nama,
+                      penanggung_jawab: r.penanggung_jawab,
+                      anggaran: r.anggaran,
+                      lokasi: r.lokasi_teks || "-",
+                      status: r.status,
+                    })),
+                    orientation: "landscape",
+                  })
+                }
                 disabled={rows.length === 0}
               >
                 <Printer className="h-4 w-4" />

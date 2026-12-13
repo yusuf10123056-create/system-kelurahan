@@ -3,6 +3,7 @@
 import * as React from "react";
 import { Download, FileCheck2, Printer, ShieldAlert, Users, UserCheck } from "lucide-react";
 import { INSTANSI_CONFIG } from "@/lib/config/instansi";
+import { printOfficialTableDocument } from "@/lib/print-official";
 import { usePengurusList, useSkKepengurusanList } from "@/lib/api/pengurus-api";
 import { useRtList, useRwList } from "@/lib/api/wilayah-api";
 import { formatTanggalId } from "@/lib/data/kependudukanHelpers";
@@ -108,6 +109,32 @@ export function RekapPotensiPemView() {
     return { rows: computed, totals };
   }, [rwList, rtList, skList, pengurusList]);
 
+  const handlePrint = () => {
+    printOfficialTableDocument({
+      title: "Rekap Potensi Kelembagaan",
+      subtitle: "Rekap otomatis dari data SK Kepengurusan dan Pengurus RW/RT",
+      columns: [
+        { key: "rw", label: "RW", align: "center" },
+        { key: "legalitas", label: "Legalitas SK RW", align: "center" },
+        { key: "sk", label: "Nomor SK & Masa Bakti" },
+        { key: "pengurusRw", label: "Pengurus RW", type: "number" },
+        { key: "jumlahRt", label: "Jumlah RT", type: "number" },
+        { key: "pengurusRt", label: "Pengurus RT", type: "number" },
+        { key: "total", label: "Total Personal", type: "number" },
+      ],
+      rows: rows.map((r) => ({
+        rw: `RW ${r.rwNo}`,
+        legalitas: r.legalitasStatus,
+        sk: `${r.skNomorTerbaru} (${r.masaBaktiTerbaru})`,
+        pengurusRw: r.pengurusRwCount,
+        jumlahRt: r.rtCount,
+        pengurusRt: r.pengurusRtCount,
+        total: r.totalPersonal,
+      })),
+      orientation: "landscape",
+    });
+  };
+
   const handleExportCsv = () => {
     const headers = [
       "RW",
@@ -168,7 +195,7 @@ export function RekapPotensiPemView() {
               <Button
                 type="button"
                 variant="outline"
-                onClick={() => window.print()}
+                onClick={handlePrint}
                 disabled={rows.length === 0}
               >
                 <Printer className="h-4 w-4" />

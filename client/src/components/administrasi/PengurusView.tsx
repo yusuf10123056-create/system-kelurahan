@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { printOfficialTableDocument } from "@/lib/print-official";
 import type { ColumnDef } from "@tanstack/react-table";
 import {
   ArrowLeft,
@@ -1207,7 +1208,35 @@ function PengurusInner({ mode }: { mode: "RW" | "RT" }) {
               <Button
                 type="button"
                 variant="outline"
-                onClick={() => window.print()}
+                onClick={() =>
+                  printOfficialTableDocument({
+                    title: `Daftar Pengurus ${mode} ${INSTANSI_CONFIG.namaKelurahan}`,
+                    subtitle: `Data Pengurus ${tab} — ${INSTANSI_CONFIG.namaKelurahan}`,
+                    columns: [
+                      { key: "rw", label: "RW", align: "center" },
+                      { key: "rt", label: "RT", align: "center" },
+                      { key: "nama", label: "Nama" },
+                      { key: "jabatan", label: "Jabatan" },
+                      { key: "seksi", label: "Seksi" },
+                      { key: "jk", label: "L/P", align: "center" },
+                      { key: "masa_bakti", label: "Masa Bakti", align: "center" },
+                      { key: "sk", label: "Nomor SK" },
+                      { key: "kontak", label: "Kontak" },
+                    ],
+                    rows: rows.map((r) => ({
+                      rw: r.rwLabel,
+                      rt: r.rtLabel,
+                      nama: r.pengurus.nama,
+                      jabatan: r.jabatanNama,
+                      seksi: r.seksiNama,
+                      jk: r.pengurus.jenis_kelamin,
+                      masa_bakti: r.masaBakti,
+                      sk: r.skNomor,
+                      kontak: r.pengurus.kontak,
+                    })),
+                    orientation: "landscape",
+                  })
+                }
                 disabled={rows.length === 0}
               >
                 <Printer className="h-4 w-4" />

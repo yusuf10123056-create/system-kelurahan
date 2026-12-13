@@ -4,6 +4,7 @@ import * as React from "react";
 import { useSearchParams } from "next/navigation";
 import { Download, Printer } from "lucide-react";
 import { INSTANSI_CONFIG } from "@/lib/config/instansi";
+import { printOfficialSectionsDocument } from "@/lib/print-official";
 import { useLaporanBulanan } from "@/lib/api/agregat-api";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -43,6 +44,7 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
   const rtParam = searchParams.get("rt") ?? "";
 
   const [tab, setTab] = React.useState<ReportTab>("LAMPID");
+  const reportContainerRef = React.useRef<HTMLDivElement>(null);
   const [bulan, setBulan] = React.useState(() =>
     new Date().toISOString().slice(0, 7)
   );
@@ -71,6 +73,39 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
     [data]
   );
   const profilRwRows = React.useMemo(() => data?.profil_rw ?? [], [data]);
+
+  const handlePrint = () => {
+    const container = reportContainerRef.current;
+    const TAB_TITLES: Record<ReportTab, string> = {
+      A1: "Buku Induk Penduduk Tetap",
+      A2: "Buku Penduduk Sementara / Musiman",
+      PENGURUS_LINMAS: "Buku Data Pengurus RW-RT & Anggota Linmas",
+      LAMPID: "Laporan Bulanan Penduduk (LAMPID)",
+      AGAMA: "Laporan Penduduk Menurut Golongan Agama",
+      PDMP: "Laporan Penduduk Menurut Pendidikan & Mata Pencaharian (PDMP)",
+      UMUR: "Laporan Penduduk Menurut Kelompok Umur",
+      PERKEMBANGAN: "Buku Perkembangan Penduduk",
+      PROFIL_RW: "Profil RW",
+    };
+
+    const tableEl = container?.querySelector("table");
+    let bodyHtml = "";
+    if (tableEl) {
+      const cloned = tableEl.cloneNode(true) as HTMLTableElement;
+      cloned.className = "tbl compact";
+      bodyHtml = cloned.outerHTML;
+    } else if (container) {
+      bodyHtml = container.innerHTML;
+    }
+
+    printOfficialSectionsDocument({
+      docTitle: `${TAB_TITLES[tab]} — ${namaBulan} ${tahunNum}`,
+      title: TAB_TITLES[tab],
+      subtitle: `${INSTANSI_CONFIG.namaKelurahan} \u2022 Bulan ${namaBulan} ${tahunNum}`,
+      bodyHtml,
+      orientation: tab === "PROFIL_RW" ? "portrait" : "landscape",
+    });
+  };
 
   const handleExportCsv = () => {
     const esc = (v: string | number) => {
@@ -270,7 +305,7 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
                 <Button
                   type="button"
                   variant="outline"
-                  onClick={() => window.print()}
+                  onClick={handlePrint}
                 >
                   <Printer className="h-4 w-4" />
                   <span>Cetak PDF</span>
@@ -298,7 +333,7 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
               type="button"
               variant="outline"
               size="sm"
-              onClick={() => window.print()}
+              onClick={handlePrint}
             >
               <Printer className="h-4 w-4" />
               <span>Cetak PDF</span>
@@ -364,6 +399,7 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
         />
       </div>
 
+      <div ref={reportContainerRef}>
       {/* TAB A.1: BUKU INDUK PENDUDUK TETAP */}
       {tab === "A1" && (
         <Card className="overflow-hidden">
@@ -913,6 +949,7 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
           ))}
         </div>
       )}
+      </div>
     </div>
   );
 }

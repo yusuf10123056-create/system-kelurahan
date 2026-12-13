@@ -4,6 +4,7 @@ import * as React from "react";
 import { useSearchParams } from "next/navigation";
 import { Download, Lock, Printer, Save } from "lucide-react";
 import { INSTANSI_CONFIG } from "@/lib/config/instansi";
+import { printPotensiSegmentDocument } from "@/lib/print-potensi";
 import { useAuthMe } from "@/lib/api/auth-api";
 import {
   useLogPotensiAudit,
@@ -393,6 +394,127 @@ function PotensiFormInner({
     setTimeout(() => setSavedNotice(null), 4000);
   };
 
+  const handlePrint = () => {
+    const selectedRw = activeRws.find((r) => r.id === rwParam);
+    const selectedRt = activeRtsInRw.find((r) => r.id === rtParam);
+    const sectionTitle = activeSegment
+      ? `${title} — ${activeSegment.label}`
+      : title;
+
+    if (mode === "FORM_RT" && selectedRt) {
+      const rows = visibleIndikators.map((ind) => {
+        if (ind.sumber === "TURUNAN") {
+          return {
+            label: ind.label,
+            satuan: ind.satuan,
+            cells: [
+              String(
+                getTurunanValue(ind, {
+                  rwId: selectedRw?.id,
+                  rtId: selectedRt.id,
+                })
+              ),
+            ],
+          };
+        }
+        const vals = ind.komponen.map((k) => {
+          const entry = valueMap.get(`${selectedRt.id}::${ind.id}::${k}`);
+          if (ind.tipe_input === "NUMBER") {
+            return String(entry?.num ?? 0);
+          }
+          return entry?.text?.trim() || "-";
+        });
+        return {
+          label: ind.label,
+          satuan: ind.satuan,
+          cells: [
+            ind.komponen.length > 1
+              ? ind.komponen.map((k, idx) => `${k}: ${vals[idx]}`).join(" • ")
+              : (vals[0] ?? "-"),
+          ],
+        };
+      });
+      printPotensiSegmentDocument({
+        title: sectionTitle,
+        subtitle: "Form RT",
+        periode: activePeriode,
+        rw: selectedRw,
+        rt: selectedRt,
+        columns: [`Isian (RT ${selectedRt.no})`],
+        rows,
+      });
+      return;
+    }
+
+    if (mode === "MATRIKS_RT" && selectedRw) {
+      const rts = activeRtsInRw;
+      const rows = visibleIndikators.map((ind) => {
+        const rtCells = rts.map((rt) => {
+          if (ind.sumber === "TURUNAN") {
+            return String(
+              getTurunanValue(ind, { rwId: selectedRw.id, rtId: rt.id })
+            );
+          }
+          const entry = valueMap.get(
+            `${rt.id}::${ind.id}::${ind.komponen[0] ?? "jumlah"}`
+          );
+          if (ind.tipe_input === "NUMBER") {
+            return String(entry?.num ?? 0);
+          }
+          return entry?.text?.trim() || "-";
+        });
+        const totalRw = rollupIndikatorForRts(
+          ind,
+          rts.map((r) => r.id),
+          selectedRw.id
+        );
+        return {
+          label: ind.label,
+          satuan: ind.satuan,
+          cells: [...rtCells, totalRw || "-"],
+        };
+      });
+      printPotensiSegmentDocument({
+        title: sectionTitle,
+        subtitle: `Matriks RT (RW ${selectedRw.no})`,
+        periode: activePeriode,
+        rw: selectedRw,
+        columns: [...rts.map((r) => `RT ${r.no}`), `Total RW ${selectedRw.no}`],
+        rows,
+      });
+      return;
+    }
+
+    const allActiveRtIds = rtList.filter((r) => r.aktif).map((r) => r.id);
+    const rows = visibleIndikators
+      .filter((ind) => ind.tipe_input !== "TEXT")
+      .map((ind) => {
+        const rwCells = activeRws.map((rw) => {
+          const rtsInRw = rtList
+            .filter((r) => r.aktif && r.rw_id === rw.id)
+            .map((r) => r.id);
+          return rollupIndikatorForRts(ind, rtsInRw, rw.id) || "-";
+        });
+        const totalKel = rollupIndikatorForRts(ind, allActiveRtIds) || "-";
+        return {
+          label: ind.label,
+          satuan: ind.satuan,
+          cells: [...rwCells, totalKel],
+        };
+      });
+
+    printPotensiSegmentDocument({
+      title: sectionTitle,
+      subtitle: "Rollup Kelurahan",
+      periode: activePeriode,
+      columns: [
+        ...activeRws.map((r) => `RW ${r.no}`),
+        `Total ${INSTANSI_CONFIG.kodeWilayahSingkat}`,
+      ],
+      rows,
+    });
+  };
+
   const handleExportCsv = () => {
     const allActiveRtIds = rtList.filter((r) => r.aktif).map((r) => r.id);
     const headers = ["KODE", "SUBBAB", "INDIKATOR", "SATUAN", "ROLLUP KELURAHAN"];
@@ -433,7 +555,7 @@ function PotensiFormInner({
                 <Button
                   type="button"
                   variant="outline"
-                  onClick={() => window.print()}
+                  onClick={handlePrint}
                   disabled={visibleIndikators.length === 0}
                 >
                   <Printer className="h-4 w-4" />
@@ -469,7 +591,7 @@ function PotensiFormInner({
               type="button"
               variant="outline"
               size="sm"
-              onClick={() => window.print()}
+              onClick={handlePrint}
               disabled={visibleIndikators.length === 0}
             >
               <Printer className="h-4 w-4" />

@@ -5,6 +5,7 @@ import type { ColumnDef } from "@tanstack/react-table";
 import { Download, Pencil, Plus, Printer, Trash2 } from "lucide-react";
 import { useUrlPagination } from "@/lib/hooks/useUrlPagination";
 import { INSTANSI_CONFIG } from "@/lib/config/instansi";
+import { printOfficialTableDocument } from "@/lib/print-official";
 import { canUser, useAuthMe } from "@/lib/api/auth-api";
 import {
   useCreateLayanan,
@@ -859,7 +860,31 @@ function LayananInner({ kategori }: { kategori: LayananKategori }) {
               <Button
                 type="button"
                 variant="outline"
-                onClick={() => window.print()}
+                onClick={() =>
+                  printOfficialTableDocument({
+                    title: meta.title,
+                    subtitle: `${meta.subtitle} — ${INSTANSI_CONFIG.namaKelurahan}`,
+                    columns: [
+                      { key: "no_registrasi", label: "No. Registrasi", align: "center" },
+                      { key: "nik", label: "NIK Pemohon", align: "center" },
+                      { key: "nama", label: "Nama Pemohon" },
+                      { key: "wilayah", label: "RW / RT", align: "center" },
+                      { key: "jenis", label: "Jenis Layanan" },
+                      { key: "status", label: "Status", align: "center" },
+                      { key: "tgl_masuk", label: "Tgl Masuk", type: "date" },
+                    ],
+                    rows: rows.map((r) => ({
+                      no_registrasi: r.no_registrasi,
+                      nik: maskNik(r.nik_pemohon, activeRole),
+                      nama: r.nama_pemohon,
+                      wilayah: `RW ${r.rw_no} / RT ${r.rt_no}`,
+                      jenis: r.jenis_layanan_nama,
+                      status: r.status,
+                      tgl_masuk: r.tgl_masuk,
+                    })),
+                    orientation: "landscape",
+                  })
+                }
                 disabled={rows.length === 0}
               >
                 <Printer className="h-4 w-4" />
