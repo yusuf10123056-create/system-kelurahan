@@ -376,7 +376,7 @@ export function KatalogIndikatorView() {
         unitLabel="indikator"
         stickyFirstColumn={false}
         emptyTitle="Katalog indikator masih kosong"
-        emptyDescription="Klik 'Muat Katalog Standar' untuk memuat indikator Potensi Bab I, II, IV."
+        emptyDescription="Klik 'Muat Katalog Standar' untuk memuat daftar indikator Potensi."
       />
 
       <FormModal

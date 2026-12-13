@@ -369,7 +369,7 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
         <Card className="overflow-hidden">
           <CardHeader className="border-b border-border text-center">
             <CardTitle className="text-sm font-bold uppercase">
-              A.1 BUKU INDUK PENDUDUK TETAP (RT/RW)
+              BUKU INDUK PENDUDUK TETAP (RT/RW)
             </CardTitle>
             <p className="text-xs text-muted-foreground">
               {INSTANSI_CONFIG.namaKelurahan} — BULAN: {namaBulan} {tahunNum}
@@ -451,7 +451,7 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
         <Card className="overflow-hidden">
           <CardHeader className="border-b border-border text-center">
             <CardTitle className="text-sm font-bold uppercase">
-              A.2 BUKU PENDUDUK SEMENTARA / MUSIMAN
+              BUKU PENDUDUK SEMENTARA / MUSIMAN
             </CardTitle>
             <p className="text-xs text-muted-foreground">
               {INSTANSI_CONFIG.namaKelurahan} — BULAN: {namaBulan} {tahunNum}
@@ -512,7 +512,7 @@ function LaporanBulananInner({ embedded = false }: { embedded?: boolean }) {
         <Card className="overflow-hidden">
           <CardHeader className="border-b border-border text-center">
             <CardTitle className="text-sm font-bold uppercase">
-              B. BUKU DATA PENGURUS RW-RT-ANGGOTA LINMAS
+              BUKU DATA PENGURUS RW-RT-ANGGOTA LINMAS
             </CardTitle>
             <p className="text-xs text-muted-foreground">
               {INSTANSI_CONFIG.namaKelurahan} — BULAN: {namaBulan} {tahunNum}

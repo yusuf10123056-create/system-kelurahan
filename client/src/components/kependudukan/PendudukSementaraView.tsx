@@ -240,7 +240,7 @@ function SementaraFormInner({
               : "Tambah Penduduk Sementara (Antar-Wilayah)"}
           </DialogTitle>
           <DialogDescription>
-            Penduduk non-permanen (Format Model A.2) yang tinggal sementara di wilayah kelurahan.
+            Penduduk non-permanen yang tinggal sementara di wilayah kelurahan.
           </DialogDescription>
         </DialogHeader>
 
@@ -732,7 +732,7 @@ function PendudukSementaraInner() {
         eyebrow="KEPENDUDUKAN NON-PERMANEN"
         eyebrowIcon="UserCheck"
         title="Penduduk Sementara (Antar-Wilayah)"
-        subtitle={`Penduduk pendatang/tinggal sementara (Format Model A.2) — ${INSTANSI_CONFIG.namaKelurahan}.`}
+        subtitle={`Penduduk pendatang/tinggal sementara — ${INSTANSI_CONFIG.namaKelurahan}.`}
         actions={
           canCreate ? (
             <GatedButton

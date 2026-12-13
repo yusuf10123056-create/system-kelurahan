@@ -52,18 +52,18 @@ const SDA_SEGMENTS: PotensiSegment[] = [
 ];
 
 const PRASARANA_SEGMENTS: PotensiSegment[] = [
-  { id: "IV.A", label: "A. Transportasi", prefixes: ["IV.A."] },
-  { id: "IV.B", label: "B. Komunikasi", prefixes: ["IV.B."] },
-  { id: "IV.C", label: "C. Air Bersih", prefixes: ["IV.C."] },
-  { id: "IV.D", label: "D. Drainase", prefixes: ["IV.D."] },
-  { id: "IV.E", label: "E. Pemerintahan", prefixes: ["IV.E."] },
-  { id: "IV.F", label: "F. Peribadatan", prefixes: ["IV.F."] },
-  { id: "IV.G", label: "G. Olah Raga", prefixes: ["IV.G."] },
-  { id: "IV.H", label: "H. Kesehatan", prefixes: ["IV.H."] },
-  { id: "IV.I", label: "I. Pendidikan", prefixes: ["IV.I."] },
-  { id: "IV.J", label: "J. Penerangan", prefixes: ["IV.J."] },
-  { id: "IV.K", label: "K. Hiburan", prefixes: ["IV.K."] },
-  { id: "IV.L", label: "L. Persampahan", prefixes: ["IV.L."] },
+  { id: "IV.A", label: "Transportasi", prefixes: ["IV.A."] },
+  { id: "IV.B", label: "Komunikasi", prefixes: ["IV.B."] },
+  { id: "IV.C", label: "Air Bersih", prefixes: ["IV.C."] },
+  { id: "IV.D", label: "Drainase", prefixes: ["IV.D."] },
+  { id: "IV.E", label: "Pemerintahan", prefixes: ["IV.E."] },
+  { id: "IV.F", label: "Peribadatan", prefixes: ["IV.F."] },
+  { id: "IV.G", label: "Olah Raga", prefixes: ["IV.G."] },
+  { id: "IV.H", label: "Kesehatan", prefixes: ["IV.H."] },
+  { id: "IV.I", label: "Pendidikan", prefixes: ["IV.I."] },
+  { id: "IV.J", label: "Penerangan", prefixes: ["IV.J."] },
+  { id: "IV.K", label: "Hiburan", prefixes: ["IV.K."] },
+  { id: "IV.L", label: "Persampahan", prefixes: ["IV.L."] },
 ];
 
 export default function DynamicRolePage() {

@@ -194,7 +194,7 @@ export function RekapPotensiPemView() {
           <CardHeader className="pb-2">
             <CardDescription className="flex items-center gap-1.5 text-xs">
               <FileCheck2 className="h-3.5 w-3.5 text-emerald-600" />
-              <span>I.A Legalitas SK RW Aktif</span>
+              <span>Legalitas SK RW Aktif</span>
             </CardDescription>
             <CardTitle className="text-2xl font-bold text-foreground">
               {totals.skAktif} / {rows.length} RW
@@ -216,7 +216,7 @@ export function RekapPotensiPemView() {
           <CardHeader className="pb-2">
             <CardDescription className="flex items-center gap-1.5 text-xs">
               <UserCheck className="h-3.5 w-3.5 text-primary" />
-              <span>I.B Personal Pengurus RW</span>
+              <span>Personal Pengurus RW</span>
             </CardDescription>
             <CardTitle className="text-2xl font-bold text-foreground">
               {totals.pengurusRw} orang
@@ -231,7 +231,7 @@ export function RekapPotensiPemView() {
           <CardHeader className="pb-2">
             <CardDescription className="flex items-center gap-1.5 text-xs">
               <Users className="h-3.5 w-3.5 text-primary" />
-              <span>I.C Personal Pengurus RT</span>
+              <span>Personal Pengurus RT</span>
             </CardDescription>
             <CardTitle className="text-2xl font-bold text-foreground">
               {totals.pengurusRt} orang
@@ -264,11 +264,11 @@ export function RekapPotensiPemView() {
             <thead>
               <tr className="border-b border-border bg-slate-50/80 text-[11px] font-semibold tracking-wider text-slate-500 uppercase">
                 <th className="px-4 py-3.5">RW</th>
-                <th className="px-4 py-3.5">I.A LEGALITAS SK RW</th>
+                <th className="px-4 py-3.5">LEGALITAS SK RW</th>
                 <th className="px-4 py-3.5">NOMOR SK &amp; MASA BAKTI</th>
-                <th className="px-4 py-3.5 text-right">I.B PENGURUS RW</th>
+                <th className="px-4 py-3.5 text-right">PENGURUS RW</th>
                 <th className="px-4 py-3.5 text-right">JUMLAH RT</th>
-                <th className="px-4 py-3.5 text-right">I.C PENGURUS RT</th>
+                <th className="px-4 py-3.5 text-right">PENGURUS RT</th>
                 <th className="bg-primary-soft/50 px-4 py-3.5 text-right text-primary">
                   TOTAL PERSONAL
                 </th>

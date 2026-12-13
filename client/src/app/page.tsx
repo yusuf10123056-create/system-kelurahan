@@ -20,7 +20,7 @@ const HERO_FEATURES = [
   "Persetujuan berjenjang Program Kerja & Rencana Giat ke Lurah",
   "Pencatatan Surat Masuk & Disposisi Instan ke Seksi Pelaksana",
   "Single Source of Truth Kependudukan, LAMPID, RW/RT & Sarpras",
-  "Pemantauan Data Potensi Bab I–IV & Laporan Kependudukan Terintegrasi",
+  "Pemantauan Data Potensi & Laporan Kependudukan Terintegrasi",
 ];
 
 export default function LoginPage() {
