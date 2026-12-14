@@ -1,4 +1,7 @@
-import type { AnalisisSdmDto } from "@/lib/api/agregat-api";
+import type {
+  AnalisisSdmDto,
+  LaporanBulananDto,
+} from "@/lib/api/agregat-api";
 import type {
   PengurusDto,
   SkKepengurusanDto,
@@ -37,6 +40,7 @@ export interface PrintPotensiAllInput {
     mataPencaharian?: AnalisisSdmDto;
     agama?: AnalisisSdmDto;
   };
+  laporanBulanan?: LaporanBulananDto;
 }
 
 function buildValueLookup(
@@ -158,7 +162,7 @@ function renderIndicatorRows(
           <td class="no">${idx + 1}.</td>
           <td>${escPrint(ind.label)}</td>
           <td class="c" style="width:24mm;">${escPrint(ind.satuan || "-")}</td>
-          <td class="${ind.tipe_input === "NUMBER" && ind.komponen.length <= 1 ? "r" : ""}" style="width:48mm;">${nilaiHtml}</td>
+          <td class="${ind.tipe_input === "NUMBER" && ind.komponen.length <= 1 ? "c" : ""}" style="width:48mm;">${nilaiHtml}</td>
         </tr>`;
     })
     .join("");
@@ -216,17 +220,17 @@ function renderSdmTable(heading: string, dto?: AnalisisSdmDto): string {
         <tr>
           <td class="no">${i + 1}.</td>
           <td>${escPrint(r.label)}</td>
-          <td class="r" style="width:20mm;">${fmtPrintNum(r.l)}</td>
-          <td class="r" style="width:20mm;">${fmtPrintNum(r.p)}</td>
-          <td class="r" style="width:22mm;">${fmtPrintNum(r.total)}</td>
+          <td class="c" style="width:20mm;">${fmtPrintNum(r.l)}</td>
+          <td class="c" style="width:20mm;">${fmtPrintNum(r.p)}</td>
+          <td class="c" style="width:22mm;">${fmtPrintNum(r.total)}</td>
         </tr>`
         )
         .join("")}
       <tr class="jumlah">
         <td colspan="2" class="c">Subtotal ${escPrint(title)}</td>
-        <td class="r">${fmtPrintNum(sub.l)}</td>
-        <td class="r">${fmtPrintNum(sub.p)}</td>
-        <td class="r">${fmtPrintNum(sub.total)}</td>
+        <td class="c">${fmtPrintNum(sub.l)}</td>
+        <td class="c">${fmtPrintNum(sub.p)}</td>
+        <td class="c">${fmtPrintNum(sub.total)}</td>
       </tr>`;
 
     return `
@@ -247,9 +251,9 @@ function renderSdmTable(heading: string, dto?: AnalisisSdmDto): string {
             ${renderGroup("Cacat Mental", mental.items, mental.sub)}
             <tr class="jumlah">
               <td colspan="2" class="c">JUMLAH TOTAL</td>
-              <td class="r">${fmtPrintNum(dto.totals.l)}</td>
-              <td class="r">${fmtPrintNum(dto.totals.p)}</td>
-              <td class="r">${fmtPrintNum(dto.totals.total)}</td>
+              <td class="c">${fmtPrintNum(dto.totals.l)}</td>
+              <td class="c">${fmtPrintNum(dto.totals.p)}</td>
+              <td class="c">${fmtPrintNum(dto.totals.total)}</td>
             </tr>
           </tbody>
         </table>
@@ -265,9 +269,9 @@ function renderSdmTable(heading: string, dto?: AnalisisSdmDto): string {
         <tr>
           <td class="no">${i + 1}.</td>
           <td>${escPrint(r.label)}</td>
-          <td class="r" style="width:20mm;">${fmtPrintNum(r.l)}</td>
-          <td class="r" style="width:20mm;">${fmtPrintNum(r.p)}</td>
-          <td class="r" style="width:22mm;">${fmtPrintNum(r.total)}</td>
+          <td class="c" style="width:20mm;">${fmtPrintNum(r.l)}</td>
+          <td class="c" style="width:20mm;">${fmtPrintNum(r.p)}</td>
+          <td class="c" style="width:22mm;">${fmtPrintNum(r.total)}</td>
         </tr>`
           )
           .join("");
@@ -289,9 +293,9 @@ function renderSdmTable(heading: string, dto?: AnalisisSdmDto): string {
           ${rowsHtml}
           <tr class="jumlah">
             <td colspan="2" class="c">JUMLAH</td>
-            <td class="r">${fmtPrintNum(dto.totals.l)}</td>
-            <td class="r">${fmtPrintNum(dto.totals.p)}</td>
-            <td class="r">${fmtPrintNum(dto.totals.total)}</td>
+            <td class="c">${fmtPrintNum(dto.totals.l)}</td>
+            <td class="c">${fmtPrintNum(dto.totals.p)}</td>
+            <td class="c">${fmtPrintNum(dto.totals.total)}</td>
           </tr>
         </tbody>
       </table>
@@ -366,9 +370,9 @@ export function printPotensiAllDocument(input: PrintPotensiAllInput) {
         </thead>
         <tbody>
           <tr class="subhead"><td colspan="3">Pengurus Harian</td></tr>
-          <tr><td class="no">1.</td><td>Ketua</td><td class="r">${fmtPrintNum(countBy(pengurusRw, (p) => p.jabatan_nama.toLowerCase().includes("ketua") && !p.jabatan_nama.toLowerCase().includes("seksi")))}</td></tr>
-          <tr><td class="no">2.</td><td>Sekretaris</td><td class="r">${fmtPrintNum(countBy(pengurusRw, (p) => p.jabatan_nama.toLowerCase().includes("sekretaris")))}</td></tr>
-          <tr><td class="no">3.</td><td>Bendahara</td><td class="r">${fmtPrintNum(countBy(pengurusRw, (p) => p.jabatan_nama.toLowerCase().includes("bendahara")))}</td></tr>
+          <tr><td class="no">1.</td><td>Ketua</td><td class="c">${fmtPrintNum(countBy(pengurusRw, (p) => p.jabatan_nama.toLowerCase().includes("ketua") && !p.jabatan_nama.toLowerCase().includes("seksi")))}</td></tr>
+          <tr><td class="no">2.</td><td>Sekretaris</td><td class="c">${fmtPrintNum(countBy(pengurusRw, (p) => p.jabatan_nama.toLowerCase().includes("sekretaris")))}</td></tr>
+          <tr><td class="no">3.</td><td>Bendahara</td><td class="c">${fmtPrintNum(countBy(pengurusRw, (p) => p.jabatan_nama.toLowerCase().includes("bendahara")))}</td></tr>
           <tr class="subhead"><td colspan="3">Jumlah Seksi-Seksi Lingkup RW</td></tr>
           ${
             Array.from(
@@ -383,14 +387,14 @@ export function printPotensiAllDocument(input: PrintPotensiAllInput) {
             )
               .map(
                 ([seksi, jml], idx) =>
-                  `<tr><td class="no">${idx + 1}.</td><td>Seksi ${escPrint(seksi)}</td><td class="r">${fmtPrintNum(jml)}</td></tr>`
+                  `<tr><td class="no">${idx + 1}.</td><td>Seksi ${escPrint(seksi)}</td><td class="c">${fmtPrintNum(jml)}</td></tr>`
               )
               .join("") ||
             `<tr><td class="c" colspan="3">Belum ada anggota seksi RW tercatat.</td></tr>`
           }
           <tr class="jumlah">
             <td colspan="2" class="c">TOTAL PERSONAL PENGURUS RW</td>
-            <td class="r">${fmtPrintNum(pengurusRw.length)}</td>
+            <td class="c">${fmtPrintNum(pengurusRw.length)}</td>
           </tr>
         </tbody>
       </table>
@@ -448,18 +452,18 @@ export function printPotensiAllDocument(input: PrintPotensiAllInput) {
                   <tr>
                     <td class="no">${i + 1}.</td>
                     <td>RW ${escPrint(r.rwNo)} / RT ${escPrint(r.rtNo)}</td>
-                    <td class="r">${fmtPrintNum(r.ketua)}</td>
-                    <td class="r">${fmtPrintNum(r.sek)}</td>
-                    <td class="r">${fmtPrintNum(r.bend)}</td>
-                    <td class="r">${fmtPrintNum(r.seksi)}</td>
-                    <td class="r"><strong>${fmtPrintNum(r.total)}</strong></td>
+                    <td class="c">${fmtPrintNum(r.ketua)}</td>
+                    <td class="c">${fmtPrintNum(r.sek)}</td>
+                    <td class="c">${fmtPrintNum(r.bend)}</td>
+                    <td class="c">${fmtPrintNum(r.seksi)}</td>
+                    <td class="c"><strong>${fmtPrintNum(r.total)}</strong></td>
                   </tr>`
                   )
                   .join("")
           }
           <tr class="jumlah">
             <td colspan="6" class="c">TOTAL PERSONAL PENGURUS RT</td>
-            <td class="r">${fmtPrintNum(pengurusRt.length)}</td>
+            <td class="c">${fmtPrintNum(pengurusRt.length)}</td>
           </tr>
         </tbody>
       </table>
@@ -539,6 +543,163 @@ export function printPotensiAllDocument(input: PrintPotensiAllInput) {
       .join("")}
   `;
 
+  const lb = input.laporanBulanan;
+  const bab5Html = lb
+    ? `
+    <div class="bab page-break"><span>V.</span><span>LAPORAN KEPENDUDUKAN (MODEL A.1 &ndash; UMUR)</span></div>
+    <div class="avoid-break">
+      <div class="subbab">A. Rekapitulasi Mutasi Penduduk (LAMPID) — Bulan ${escPrint(lb.bulan)}</div>
+      <table class="tbl compact">
+        <thead>
+          <tr>
+            <th class="no" rowspan="2">No.</th>
+            <th rowspan="2">RW</th>
+            <th rowspan="2">RT</th>
+            <th rowspan="2">KK</th>
+            <th colspan="3">Awal</th>
+            <th colspan="3">Lahir</th>
+            <th colspan="3">Mati</th>
+            <th colspan="3">Pindah</th>
+            <th colspan="3">Datang</th>
+            <th colspan="3">Akhir</th>
+          </tr>
+          <tr>
+            <th>L</th><th>P</th><th>Jml</th>
+            <th>L</th><th>P</th><th>Jml</th>
+            <th>L</th><th>P</th><th>Jml</th>
+            <th>L</th><th>P</th><th>Jml</th>
+            <th>L</th><th>P</th><th>Jml</th>
+            <th>L</th><th>P</th><th>Jml</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${
+            lb.lampid.length === 0
+              ? `<tr><td class="c" colspan="22">Belum ada data LAMPID.</td></tr>`
+              : lb.lampid
+                  .map(
+                    (r) => `
+                  <tr>
+                    <td class="no">${r.no}.</td>
+                    <td class="c">RW ${escPrint(r.rw.no)}</td>
+                    <td class="c">${fmtPrintNum(r.jmlRt)}</td>
+                    <td class="c">${fmtPrintNum(r.jmlUmpi)}</td>
+                    <td class="c">${fmtPrintNum(r.awal.l)}</td><td class="c">${fmtPrintNum(r.awal.p)}</td><td class="c">${fmtPrintNum(r.awal.t)}</td>
+                    <td class="c">${fmtPrintNum(r.lahir.l)}</td><td class="c">${fmtPrintNum(r.lahir.p)}</td><td class="c">${fmtPrintNum(r.lahir.t)}</td>
+                    <td class="c">${fmtPrintNum(r.mati.l)}</td><td class="c">${fmtPrintNum(r.mati.p)}</td><td class="c">${fmtPrintNum(r.mati.t)}</td>
+                    <td class="c">${fmtPrintNum(r.pindah.l)}</td><td class="c">${fmtPrintNum(r.pindah.p)}</td><td class="c">${fmtPrintNum(r.pindah.t)}</td>
+                    <td class="c">${fmtPrintNum(r.datang.l)}</td><td class="c">${fmtPrintNum(r.datang.p)}</td><td class="c">${fmtPrintNum(r.datang.t)}</td>
+                    <td class="c"><strong>${fmtPrintNum(r.akhir.l)}</strong></td><td class="c"><strong>${fmtPrintNum(r.akhir.p)}</strong></td><td class="c"><strong>${fmtPrintNum(r.akhir.t)}</strong></td>
+                  </tr>`
+                  )
+                  .join("")
+          }
+        </tbody>
+      </table>
+    </div>
+    <div class="avoid-break">
+      <div class="subbab">B. Golongan Agama per RW</div>
+      <table class="tbl compact">
+        <thead>
+          <tr>
+            <th class="no">No.</th>
+            <th>RW</th>
+            <th>Jml RT</th>
+            <th>Penduduk (L/P/Jml)</th>
+            <th>Islam</th>
+            <th>Kristen</th>
+            <th>Katolik</th>
+            <th>Hindu</th>
+            <th>Buddha</th>
+            <th>Lainnya</th>
+            <th>Jumlah</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${
+            lb.agama.length === 0
+              ? `<tr><td class="c" colspan="11">Belum ada data golongan agama.</td></tr>`
+              : lb.agama
+                  .map(
+                    (r) => `
+                  <tr>
+                    <td class="no">${r.no}.</td>
+                    <td class="c">RW ${escPrint(r.rw.no)}</td>
+                    <td class="c">${fmtPrintNum(r.jmlRt)}</td>
+                    <td class="c">${fmtPrintNum(r.penduduk.l)} / ${fmtPrintNum(r.penduduk.p)} / <strong>${fmtPrintNum(r.penduduk.t)}</strong></td>
+                    <td class="c">${fmtPrintNum(r.agama.islam)}</td>
+                    <td class="c">${fmtPrintNum(r.agama.kristen)}</td>
+                    <td class="c">${fmtPrintNum(r.agama.katholik)}</td>
+                    <td class="c">${fmtPrintNum(r.agama.hindu)}</td>
+                    <td class="c">${fmtPrintNum(r.agama.budha)}</td>
+                    <td class="c">${fmtPrintNum(r.agama.lain)}</td>
+                    <td class="c"><strong>${fmtPrintNum(r.agama.jml)}</strong></td>
+                  </tr>`
+                  )
+                  .join("")
+          }
+        </tbody>
+      </table>
+    </div>
+    <div class="avoid-break">
+      <div class="subbab">C. Kelompok Umur (Model UMUR)</div>
+      <table class="tbl compact">
+        <thead>
+          <tr>
+            <th class="no" rowspan="2">No.</th>
+            <th rowspan="2">Kelompok Umur</th>
+            <th colspan="3">WNI</th>
+            <th colspan="3">WNI Keturunan</th>
+            <th colspan="3">WNA</th>
+            <th colspan="3">Jumlah Total</th>
+          </tr>
+          <tr>
+            <th>L</th><th>P</th><th>Jml</th>
+            <th>L</th><th>P</th><th>Jml</th>
+            <th>L</th><th>P</th><th>Jml</th>
+            <th>L</th><th>P</th><th>Jml</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${
+            lb.umur.length === 0
+              ? `<tr><td class="c" colspan="14">Belum ada data kelompok umur.</td></tr>`
+              : lb.umur
+                  .map(
+                    (r) => `
+                  <tr>
+                    <td class="no">${r.no}.</td>
+                    <td>${escPrint(r.label)}</td>
+                    <td class="c">${fmtPrintNum(r.quad.wni.l)}</td><td class="c">${fmtPrintNum(r.quad.wni.p)}</td><td class="c">${fmtPrintNum(r.quad.wni.t)}</td>
+                    <td class="c">${fmtPrintNum(r.quad.ket.l)}</td><td class="c">${fmtPrintNum(r.quad.ket.p)}</td><td class="c">${fmtPrintNum(r.quad.ket.t)}</td>
+                    <td class="c">${fmtPrintNum(r.quad.wna.l)}</td><td class="c">${fmtPrintNum(r.quad.wna.p)}</td><td class="c">${fmtPrintNum(r.quad.wna.t)}</td>
+                    <td class="c"><strong>${fmtPrintNum(r.quad.total.l)}</strong></td><td class="c"><strong>${fmtPrintNum(r.quad.total.p)}</strong></td><td class="c"><strong>${fmtPrintNum(r.quad.total.t)}</strong></td>
+                  </tr>`
+                  )
+                  .join("")
+          }
+        </tbody>
+      </table>
+    </div>
+    <div class="avoid-break">
+      <div class="subbab">D. Ringkasan Buku Induk Penduduk (Model A.1 &amp; A.2)</div>
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th class="no">No.</th>
+            <th>Jenis Buku Kependudukan</th>
+            <th style="width:36mm;">Jumlah Tercatat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="no">1.</td><td>Penduduk Tetap (Model A.1)</td><td class="c"><strong>${fmtPrintNum(lb.a1.length)}</strong></td></tr>
+          <tr><td class="no">2.</td><td>Penduduk Sementara / Musiman (Model A.2)</td><td class="c"><strong>${fmtPrintNum(lb.a2.length)}</strong></td></tr>
+          <tr><td class="no">3.</td><td>Pengurus RW/RT &amp; Anggota Linmas</td><td class="c"><strong>${fmtPrintNum(lb.pengurus_linmas.length)}</strong></td></tr>
+        </tbody>
+      </table>
+    </div>`
+    : "";
+
   const wilayahLabel = input.rt
     ? `RW ${input.rw?.no ?? "-"} / RT ${input.rt.no}`
     : input.rw
@@ -556,7 +717,7 @@ export function printPotensiAllDocument(input: PrintPotensiAllInput) {
       ? `DAFTAR POTENSI RW ${input.rw.no}`
       : `DAFTAR POTENSI ${INSTANSI_CONFIG.namaKelurahan.toUpperCase()}`,
     subtitle: `Wilayah: ${wilayahLabel} \u2022 ${periodeLabel}`,
-    bodyHtml: bab1Html + bab2Html + bab3Html + bab4Html,
+    bodyHtml: bab1Html + bab2Html + bab3Html + bab4Html + bab5Html,
     orientation: "portrait",
     signatoryRole: `Lurah ${INSTANSI_CONFIG.kodeWilayahSingkat},`,
   });

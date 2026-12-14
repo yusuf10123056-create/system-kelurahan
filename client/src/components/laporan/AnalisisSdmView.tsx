@@ -97,17 +97,17 @@ function AnalisisSdmInner({
           <tr>
             <td class="no">${i + 1}.</td>
             <td>${escPrint(r.label)}</td>
-            <td class="r">${fmtPrintNum(r.l)}</td>
-            <td class="r">${fmtPrintNum(r.p)}</td>
-            <td class="r">${fmtPrintNum(r.total)}</td>
+            <td class="c">${fmtPrintNum(r.l)}</td>
+            <td class="c">${fmtPrintNum(r.p)}</td>
+            <td class="c">${fmtPrintNum(r.total)}</td>
           </tr>`
           )
           .join("")}
         <tr class="jumlah">
           <td colspan="2" class="c">Subtotal ${escPrint(gTitle)}</td>
-          <td class="r">${fmtPrintNum(sub.l)}</td>
-          <td class="r">${fmtPrintNum(sub.p)}</td>
-          <td class="r">${fmtPrintNum(sub.total)}</td>
+          <td class="c">${fmtPrintNum(sub.l)}</td>
+          <td class="c">${fmtPrintNum(sub.p)}</td>
+          <td class="c">${fmtPrintNum(sub.total)}</td>
         </tr>`;
 
       bodyHtml = `
@@ -126,9 +126,9 @@ function AnalisisSdmInner({
             ${renderGroup("Cacat Mental", disabilitasGroups.mental.items, disabilitasGroups.mental.sub)}
             <tr class="jumlah">
               <td colspan="2" class="c">JUMLAH TOTAL</td>
-              <td class="r">${fmtPrintNum(totals.l)}</td>
-              <td class="r">${fmtPrintNum(totals.p)}</td>
-              <td class="r">${fmtPrintNum(totals.total)}</td>
+              <td class="c">${fmtPrintNum(totals.l)}</td>
+              <td class="c">${fmtPrintNum(totals.p)}</td>
+              <td class="c">${fmtPrintNum(totals.total)}</td>
             </tr>
           </tbody>
         </table>`;
@@ -154,18 +154,18 @@ function AnalisisSdmInner({
                     <tr>
                       <td class="no">${i + 1}.</td>
                       <td>${escPrint(r.label)}</td>
-                      <td class="r">${fmtPrintNum(r.l)}</td>
-                      <td class="r">${fmtPrintNum(r.p)}</td>
-                      <td class="r">${fmtPrintNum(r.total)}</td>
+                      <td class="c">${fmtPrintNum(r.l)}</td>
+                      <td class="c">${fmtPrintNum(r.p)}</td>
+                      <td class="c">${fmtPrintNum(r.total)}</td>
                     </tr>`
                     )
                     .join("")
             }
             <tr class="jumlah">
               <td colspan="2" class="c">JUMLAH</td>
-              <td class="r">${fmtPrintNum(totals.l)}</td>
-              <td class="r">${fmtPrintNum(totals.p)}</td>
-              <td class="r">${fmtPrintNum(totals.total)}</td>
+              <td class="c">${fmtPrintNum(totals.l)}</td>
+              <td class="c">${fmtPrintNum(totals.p)}</td>
+              <td class="c">${fmtPrintNum(totals.total)}</td>
             </tr>
           </tbody>
         </table>

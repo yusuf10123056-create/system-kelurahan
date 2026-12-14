@@ -3,7 +3,11 @@
 import * as React from "react";
 import { Printer } from "lucide-react";
 import { INSTANSI_CONFIG } from "@/lib/config/instansi";
-import { useAnalisisSdm, type SdmDimensi } from "@/lib/api/agregat-api";
+import {
+  useAnalisisSdm,
+  useLaporanBulanan,
+  type SdmDimensi,
+} from "@/lib/api/agregat-api";
 import {
   usePengurusList,
   useSkKepengurusanList,
@@ -95,6 +99,10 @@ export function DataPotensiAllPanel() {
   const [periodeId, setPeriodeId] = React.useState("");
   const [rwId, setRwId] = React.useState("");
   const [rtId, setRtId] = React.useState("");
+  const currentMonth = React.useMemo(
+    () => new Date().toISOString().slice(0, 7),
+    []
+  );
 
   const activePeriode = React.useMemo(
     () =>
@@ -150,6 +158,11 @@ export function DataPotensiAllPanel() {
     rwId || undefined,
     rtId || undefined
   );
+  const { data: laporanBulanan } = useLaporanBulanan(
+    currentMonth,
+    rwId || undefined,
+    rtId || undefined
+  );
 
   const selectedRw = activeRws.find((r) => r.id === rwId);
   const selectedRt = activeRts.find((r) => r.id === rtId);
@@ -173,6 +186,7 @@ export function DataPotensiAllPanel() {
         mataPencaharian: sdmMataPencaharian,
         agama: sdmAgama,
       },
+      laporanBulanan,
     });
   };
 
@@ -281,6 +295,14 @@ export function DataPotensiAllPanel() {
             </div>
             <p className="mt-1 text-xs text-muted-foreground">
               Transportasi, Komunikasi, Air Bersih, Drainase, Pemerintahan, Peribadatan, Olah Raga, Kesehatan, Pendidikan, Penerangan, Hiburan &amp; TPS ({countBy("IV.")} indikator).
+            </p>
+          </div>
+          <div className="rounded-xl border border-border bg-muted/30 p-3.5 sm:col-span-2 lg:col-span-4">
+            <div className="text-xs font-bold text-foreground">
+              V. Laporan Kependudukan (Model A.1 &ndash; UMUR)
+            </div>
+            <p className="mt-1 text-xs text-muted-foreground">
+              LAMPID, Golongan Agama, Kelompok Umur, serta ringkasan Penduduk Tetap (A.1), Penduduk Sementara (A.2), dan Pengurus/Linmas bulan {currentMonth}.
             </p>
           </div>
         </div>

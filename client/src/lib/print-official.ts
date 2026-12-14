@@ -222,8 +222,9 @@ export function docStylesA4(
   table.tbl tr.subhead td { font-weight: bold; background: #F3F4F6; }
   table.tbl thead { display: table-header-group; }
   table.tbl tr { break-inside: avoid; page-break-inside: avoid; }
-  .c { text-align: center; }
+  .c, .text-center, .text-right { text-align: center; }
   .r { text-align: right; }
+  .font-bold, .font-semibold { font-weight: bold; }
   .no { width: 8mm; text-align: center; }
 
   .catatan { font-size: 9pt; font-style: italic; margin: 2px 0 8px; }
@@ -337,7 +338,7 @@ function formatCellValue(
   if (type === "number" || typeof val === "number") {
     const n = Number(val);
     if (!Number.isNaN(n)) {
-      return { text: n.toLocaleString("id-ID"), cls: "r" };
+      return { text: n.toLocaleString("id-ID"), cls: "c" };
     }
   }
   if (type === "date") {
