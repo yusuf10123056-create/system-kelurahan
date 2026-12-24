@@ -1,0 +1,4 @@
+@echo off
+title Buat Shortcut Desktop - Sistem Kelurahan
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$root = '%~dp0'.TrimEnd('\'); $q = [char]34; $desktop = [Environment]::GetFolderPath('Desktop'); $lnkPath = Join-Path $desktop 'Sistem Kelurahan.lnk'; $uiPath = Join-Path $root 'kelurahan-launcher-ui.ps1'; $ws = New-Object -ComObject WScript.Shell; $sc = $ws.CreateShortcut($lnkPath); $sc.TargetPath = 'powershell.exe'; $sc.Arguments = '-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File ' + $q + $uiPath + $q; $sc.WorkingDirectory = $root; $sc.IconLocation = (Join-Path $root 'launcher-icon.ico') + ',0'; $sc.Description = 'Launcher Sistem Informasi Satu Data Kelurahan (Wi-Fi / LAN)'; $sc.Save(); Write-Host ''; Write-Host 'Shortcut berhasil dibuat di Desktop:' -ForegroundColor Green; Write-Host $lnkPath -ForegroundColor Cyan; Write-Host ''"
+pause
