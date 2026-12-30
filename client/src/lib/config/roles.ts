@@ -909,6 +909,30 @@ export const ROLE_MENUS: Record<RoleCode, RoleMenuConfig> = {
         ],
       },
       {
+        id: "sekel-potensi",
+        label: "DATA POTENSI",
+        icon: "PieChart",
+        defaultOpen: true,
+        items: [
+          {
+            id: "sekel-periode-potensi",
+            label: "Periode Potensi",
+            href: "/sekel/periode-potensi",
+            icon: "CalendarClock",
+            module: "potensi_sendiri",
+            siap: true,
+          },
+          {
+            id: "sekel-katalog-indikator",
+            label: "Katalog Indikator",
+            href: "/sekel/katalog-indikator",
+            icon: "ListChecks",
+            module: "katalog_indikator",
+            siap: true,
+          },
+        ],
+      },
+      {
         id: "sekel-pengawasan",
         label: "PENGAWASAN",
         icon: "ShieldCheck",

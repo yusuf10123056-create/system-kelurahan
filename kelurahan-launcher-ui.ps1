@@ -2,6 +2,92 @@
 Add-Type -AssemblyName System.Drawing
 [System.Windows.Forms.Application]::EnableVisualStyles()
 
+# Memisahkan identitas taskbar dari powershell.exe agar logo kelurahan tampil
+try {
+    Add-Type -TypeDefinition @"
+using System;
+using System.Runtime.InteropServices;
+
+public static class TaskbarIdentity {
+    [DllImport("shell32.dll", SetLastError = true)]
+    public static extern int SetCurrentProcessExplicitAppUserModelID([MarshalAs(UnmanagedType.LPWStr)] string AppID);
+
+    [DllImport("shell32.dll", SetLastError = true)]
+    private static extern int SHGetPropertyStoreForWindow(IntPtr hwnd, ref Guid iid, [Out, MarshalAs(UnmanagedType.Interface)] out IPropertyStore propertyStore);
+
+    [DllImport("user32.dll", CharSet = CharSet.Auto)]
+    public static extern IntPtr SendMessage(IntPtr hWnd, int Msg, IntPtr wParam, IntPtr lParam);
+
+    [DllImport("user32.dll", CharSet = CharSet.Auto, SetLastError = true)]
+    public static extern IntPtr LoadImage(IntPtr hinst, string lpszName, uint uType, int cxDesired, int cyDesired, uint fuLoad);
+
+    public const int WM_SETICON = 0x0080;
+    public const int ICON_SMALL = 0;
+    public const int ICON_BIG = 1;
+    public const uint IMAGE_ICON = 1;
+    public const uint LR_LOADFROMFILE = 0x0010;
+
+    [StructLayout(LayoutKind.Sequential, Pack = 4)]
+    private struct PROPERTYKEY {
+        public Guid fmtid;
+        public uint pid;
+    }
+
+    [StructLayout(LayoutKind.Explicit)]
+    private struct PROPVARIANT {
+        [FieldOffset(0)] public ushort vt;
+        [FieldOffset(8)] public IntPtr pointerValue;
+    }
+
+    [ComImport, Guid("886D8EEB-8CF2-4446-8D02-CDBA1DBDCF99"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+    private interface IPropertyStore {
+        int GetCount(out uint cProps);
+        int GetAt(uint iProp, out PROPERTYKEY pkey);
+        int GetValue(ref PROPERTYKEY key, out PROPVARIANT pv);
+        int SetValue(ref PROPERTYKEY key, ref PROPVARIANT pv);
+        int Commit();
+    }
+
+    private static void SetStringProp(IPropertyStore store, uint pid, string value) {
+        var key = new PROPERTYKEY { fmtid = new Guid("9F4C2855-9F79-4B39-A8D0-E1D42DE1D5F3"), pid = pid };
+        var pv = new PROPVARIANT { vt = 31, pointerValue = Marshal.StringToCoTaskMemUni(value) };
+        try {
+            store.SetValue(ref key, ref pv);
+        } finally {
+            Marshal.FreeCoTaskMem(pv.pointerValue);
+        }
+    }
+
+    public static void ApplyToWindow(IntPtr hwnd, string appId, string iconPath, string displayName) {
+        try {
+            Guid iid = new Guid("886D8EEB-8CF2-4446-8D02-CDBA1DBDCF99");
+            IPropertyStore store;
+            if (SHGetPropertyStoreForWindow(hwnd, ref iid, out store) == 0 && store != null) {
+                SetStringProp(store, 5, appId);
+                if (!string.IsNullOrEmpty(iconPath)) {
+                    SetStringProp(store, 3, iconPath + ",0");
+                }
+                if (!string.IsNullOrEmpty(displayName)) {
+                    SetStringProp(store, 4, displayName);
+                }
+                store.Commit();
+            }
+        } catch {}
+
+        try {
+            if (!string.IsNullOrEmpty(iconPath)) {
+                IntPtr hBig = LoadImage(IntPtr.Zero, iconPath, IMAGE_ICON, 48, 48, LR_LOADFROMFILE);
+                IntPtr hSmall = LoadImage(IntPtr.Zero, iconPath, IMAGE_ICON, 16, 16, LR_LOADFROMFILE);
+                if (hBig != IntPtr.Zero) SendMessage(hwnd, WM_SETICON, (IntPtr)ICON_BIG, hBig);
+                if (hSmall != IntPtr.Zero) SendMessage(hwnd, WM_SETICON, (IntPtr)ICON_SMALL, hSmall);
+            }
+        } catch {}
+    }
+}
+"@ -ErrorAction Stop
+    [void][TaskbarIdentity]::SetCurrentProcessExplicitAppUserModelID("Kelurahan.LebakGede.LauncherWiFi")
+} catch {}
+
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $serverDir = Join-Path $root "server"
 $clientDir = Join-Path $root "client"
@@ -146,9 +232,18 @@ $form.BackColor = $bgPage
 $form.Font = New-Object System.Drawing.Font("Segoe UI", 9.5)
 
 $iconPath = Join-Path $root "launcher-icon.ico"
+$form.ShowIcon = $true
+$form.ShowInTaskbar = $true
 if (Test-Path $iconPath) {
     try { $form.Icon = New-Object System.Drawing.Icon($iconPath) } catch {}
 }
+$form.Add_HandleCreated({
+    if (Test-Path $iconPath) {
+        try {
+            [TaskbarIdentity]::ApplyToWindow($form.Handle, "Kelurahan.LebakGede.LauncherWiFi", $iconPath, "Sistem Kelurahan")
+        } catch {}
+    }
+})
 
 # Header Panel
 $header = New-Object System.Windows.Forms.Panel
